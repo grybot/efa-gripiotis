@@ -1,0 +1,54 @@
+---
+/**
+ * Line drawing of an Athenian trireme, drawn like a naval architect's profile.
+ * The three tiers of oars are paths whose `d` is recomputed by the client
+ * script, so the ship can row (see src/scripts/main.ts → Rower).
+ */
+import { BANKS, HULL, RIG, STANCHIONS, bankPaths, strokeAt } from '../data/trireme';
+
+interface Props {
+  class?: string;
+  sail?: boolean;
+  label?: string;
+}
+const { class: cls = '', sail = true, label } = Astro.props;
+const rest = strokeAt(Math.PI / 2);
+const banks = BANKS.map((b) => ({ key: b.key, ...bankPaths(b, rest.angle, rest.lift) }));
+---
+
+<svg
+  class:list={['trireme', cls]}
+  viewBox="0 0 1000 280"
+  role={label ? 'img' : undefined}
+  aria-label={label}
+  aria-hidden={label ? undefined : 'true'}
+  data-trireme
+>
+  <g class="trireme__oars">
+    {
+      banks.map((b, i) => (
+        <g data-bank={i} class={`trireme__bank trireme__bank--${b.key}`}>
+          <path class="trireme__shaft" d={b.shaft} />
+          <path class="trireme__blade" d={b.blade} />
+        </g>
+      ))
+    }
+  </g>
+  {
+    sail && (
+      <g class="trireme__rig">
+        {RIG.map((d) => (
+          <path class="trireme__line" d={d} />
+        ))}
+      </g>
+    )
+  }
+  <g class="trireme__hull">
+    {HULL.map((d) => <path class="trireme__line" d={d} />)}
+    <path class="trireme__line trireme__line--fine" d={STANCHIONS} />
+    <circle class="trireme__line" cx="874" cy="184" r="7" />
+    <circle class="trireme__pupil" cx="874" cy="184" r="3" />
+    <path class="trireme__line" d="M133 49L133 18" />
+    <path class="trireme__pennant" d="M133 19L154 25L133 31Z" />
+  </g>
+</svg>

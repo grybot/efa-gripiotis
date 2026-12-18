@@ -1,0 +1,28 @@
+{
+  "title": "Η Σαλαμίνα στο Πολεμικό Μουσείο",
+  "titleEn": "Salamis at the War Museum",
+  "year": "2021",
+  "order": 1,
+  "kind": "museum",
+  "text": {
+    "el": "Η αναπαράσταση της ναυμαχίας, 2,50 × 5,50 μ., φιλοξενείται μόνιμα στο Πολεμικό Μουσείο Αθηνών.",
+    "en": "His 2.50 × 5.50 m recreation of the battle goes on permanent display at the War Museum of Athens."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2021-polemiko-mouseio/prints/0/image.webp",
+      "caption": {
+        "el": "Στην αίθουσα κλασικής αρχαιότητας του Πολεμικού Μουσείου",
+        "en": "In the War Museum’s hall of classical antiquity"
+      }
+    },
+    {
+      "image": "/src/assets/log/2021-polemiko-mouseio/prints/1/image.webp",
+      "caption": {
+        "el": "Σύνεδροι του 46ου Διεθνούς Συνεδρίου Στρατιωτικής Ιστορίας γύρω από τη Σαλαμίνα",
+        "en": "Delegates of the 46th International Congress of Military History around Salamis"
+      }
+    }
+  ]
+}

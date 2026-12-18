@@ -1,0 +1,28 @@
+{
+  "title": "«2500 χρόνια από τη Ναυμαχία της Σαλαμίνας»",
+  "titleEn": "“2,500 Years since the Battle of Salamis”",
+  "year": "2020",
+  "order": 1,
+  "kind": "stamps",
+  "text": {
+    "el": "Τα ΕΛΤΑ επιλέγουν έργα της συλλογής για τη σειρά γραμματοσήμων. Μετάλλιο του Διοικητή της Ακτοφυλακής των ΗΠΑ.",
+    "en": "Hellenic Post features works from the collection in the stamp series. Commandant’s medal of the US Coast Guard."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2020-salamina/prints/0/image.webp",
+      "caption": {
+        "el": "«2500 χρόνια — Ναυμαχία της Σαλαμίνας», ΕΛΤΑ",
+        "en": "“2,500 Years — Battle of Salamis”, Hellenic Post"
+      }
+    },
+    {
+      "image": "/src/assets/log/2020-salamina/prints/1/image.webp",
+      "caption": {
+        "el": "Το μετάλλιο του Διοικητή της Ακτοφυλακής των ΗΠΑ",
+        "en": "The US Coast Guard Commandant’s medal"
+      }
+    }
+  ]
+}

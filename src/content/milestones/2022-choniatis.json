@@ -1,0 +1,13 @@
+{
+  "title": "Ένα χειρόγραφο του Νικήτα Χωνιάτη",
+  "titleEn": "A manuscript of Niketas Choniates",
+  "year": "2022",
+  "order": 2,
+  "kind": "research",
+  "text": {
+    "el": "Συμβάλλει στην αποκωδικοποίησή του με τον βυζαντινολόγο Χαράλαμπο Δενδρινό, διευθυντή του Ελληνικού Ινστιτούτου του Royal Holloway, University of London.",
+    "en": "He helps decode it with the Byzantinist Charalambos Dendrinos, Director of the Hellenic Institute at Royal Holloway, University of London."
+  },
+  "stele": false,
+  "prints": []
+}

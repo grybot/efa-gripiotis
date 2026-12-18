@@ -1,0 +1,57 @@
+{
+  "name": "Ιστιοφόρο Μπρίκι",
+  "nameEn": "Brig",
+  "short": {
+    "el": "Μπρίκι",
+    "en": "Brig"
+  },
+  "era": {
+    "el": "18ος–19ος αι.",
+    "en": "18th–19th c."
+  },
+  "text": {
+    "el": "Το υπερήφανο «σταροκάραβο» που έσπαγε τους αποκλεισμούς και έγινε ο πυρήνας του απελευθερωτικού στόλου του 1821.",
+    "en": "The proud grain-runner that broke the blockades and became the core of the liberation fleet of 1821."
+  },
+  "spec": {},
+  "facts": [
+    {
+      "k": {
+        "el": "Εποχή",
+        "en": "Period"
+      },
+      "v": {
+        "el": "18ος–19ος αι.",
+        "en": "18th–19th c."
+      }
+    },
+    {
+      "k": {
+        "el": "Ρόλος",
+        "en": "Role"
+      },
+      "v": {
+        "el": "Σταροκάραβο, διάσπαση αποκλεισμών",
+        "en": "Grain-runner, blockade breaker"
+      }
+    },
+    {
+      "k": {
+        "el": "1821",
+        "en": "1821"
+      },
+      "v": {
+        "el": "Ο πυρήνας του στόλου",
+        "en": "Core of the fleet"
+      }
+    }
+  ],
+  "more": {
+    "el": "Με την ταχύτητα και την ευελιξία του τροφοδοτούσε τα γαλλικά λιμάνια, φέρνοντας πλούτο στους Έλληνες ναυτικούς. Με μικρά κανόνια και «μεγάλα» πληρώματα, έτρεπε σε φυγή ακόμα και μεγάλα οθωμανικά πλοία.",
+    "en": "With speed and agility it supplied the French ports, bringing wealth to Greek sailors. With small guns and “great” crews, it put even large Ottoman ships to flight."
+  },
+  "gallery": [
+    "/src/assets/ships/brig/gallery/0.webp",
+    "/src/assets/ships/brig/gallery/1.webp"
+  ]
+}

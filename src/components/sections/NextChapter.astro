@@ -1,0 +1,39 @@
+---
+import TriremeLine from '../TriremeLine.astro';
+import EraShip from '../EraShip.astro';
+import {
+  caps, site, nav, ui, hero, marquee, craft, fleet, voyage, anatomy, maker, log, contact, footer, chapters,
+  type Lang,
+} from '../../data/content';
+import { D, CUT, pic, waves, wavesFill, WAVE_UNITS, words, allShips } from '../../lib/page';
+import { routes, order, type PageKey } from '../../lib/routes';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+}
+const { lang, page = 'home' } = Astro.props;
+const t = (v: { el: string; en: string }) => v[lang];
+const home = routes.home[lang];
+const otherLang = lang === 'el' ? 'en' : 'el';
+const other = routes[page][otherLang];
+const fmtYear = (n: number) => (lang === 'el' ? n.toLocaleString('el-GR') : n.toLocaleString('en-GB'));
+const label = (k: string) => t(nav.find((n) => n.id === k)!.label);
+---
+
+{(() => {
+  const i = order.indexOf(page as (typeof order)[number]);
+  const k = i >= 0 ? order[i + 1] : undefined;
+  if (!k) return null;
+  const c = chapters.items[k];
+  return (
+    <nav class="next" aria-label={t(chapters.next)}>
+      <a class="next__link wrap" href={routes[k][lang]}>
+        <span class="next__label">{caps(t(chapters.next))}</span>
+        <span class="next__title"><span class="next__num">{c.num}</span>{t(c.title)}</span>
+        <span class="next__text">{t(c.text)}</span>
+        <svg class="next__arrow" viewBox="0 0 120 12" aria-hidden="true"><path d="M0 6h116M110 1l7 5-7 5" /></svg>
+      </a>
+    </nav>
+  );
+})()}

@@ -1,0 +1,28 @@
+{
+  "title": "Η επίσκεψη του Πρωθυπουργού",
+  "titleEn": "A visit from the Prime Minister",
+  "year": "2019",
+  "order": 2,
+  "kind": "honour",
+  "text": {
+    "el": "Ο Πρωθυπουργός Κυριάκος Μητσοτάκης τιμά τη συλλογή με την παρουσία του.",
+    "en": "Prime Minister Kyriakos Mitsotakis honours the collection with his presence."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2019-prothypourgos/prints/0/image.webp",
+      "caption": {
+        "el": "Με τον Πρωθυπουργό Κυριάκο Μητσοτάκη",
+        "en": "With Prime Minister Kyriakos Mitsotakis"
+      }
+    },
+    {
+      "image": "/src/assets/log/2019-prothypourgos/prints/1/image.webp",
+      "caption": {
+        "el": "Η επίσκεψη στη συλλογή",
+        "en": "Visiting the collection"
+      }
+    }
+  ]
+}

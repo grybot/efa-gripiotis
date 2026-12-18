@@ -1,0 +1,115 @@
+{
+  "eyebrow": {
+    "el": "Ανατομία μιας τριήρους",
+    "en": "Anatomy of a trireme"
+  },
+  "steps": [
+    {
+      "title": {
+        "el": "Τα ξύλινα τείχη",
+        "en": "The Wooden Walls"
+      },
+      "text": {
+        "el": "Οι τριήρεις, τα όμορφα αυτά σκαριά, ήταν τα περίφημα «ξύλινα τείχη» που εξασφάλισαν την ελευθερία του Ελληνισμού στη ναυμαχία της Σαλαμίνας, το 480 π.Χ.",
+        "en": "Triremes — those beautiful hulls — were the famous “wooden walls” that secured the freedom of the Greeks at the Battle of Salamis in 480 BC."
+      }
+    },
+    {
+      "title": {
+        "el": "Από το σχέδιο στο σκαρί",
+        "en": "From drawing to hull"
+      },
+      "text": {
+        "el": "Η μικροναυπήγηση ξεκινά από τη μελέτη — ναυπηγικές γραμμές, πηγές, παραστάσεις — πριν γίνει ξύλο, σχοινί και πανί.",
+        "en": "Micro-shipbuilding begins with study — hull lines, sources, depictions — before it becomes wood, rope and sail."
+      }
+    },
+    {
+      "title": {
+        "el": "Ἔμβολον & ὀφθαλμός",
+        "en": "Embolon & ophthalmos"
+      },
+      "text": {
+        "el": "Το χάλκινο έμβολο, στο ύψος της ισάλου, ήταν το κύριο όπλο της τριήρους. Πάνω του, ο ζωγραφιστός «οφθαλμός» της πλώρης.",
+        "en": "The bronze ram, at the waterline, was the trireme’s main weapon. Above it, the painted eye of the prow."
+      }
+    },
+    {
+      "title": {
+        "el": "Τρεις σειρές κουπιών",
+        "en": "Three tiers of oars"
+      },
+      "text": {
+        "el": "Θρανίτες, ζυγίτες, θαλαμίτες: κατά τις ιστορικές πηγές, 170 κωπηλάτες σε τρεις σειρές έδιναν στην τριήρη ευκινησία και ταχύτητα.",
+        "en": "Thranites, zygites, thalamites: according to the historical sources, 170 oarsmen in three tiers gave the trireme its agility and speed."
+      }
+    },
+    {
+      "title": {
+        "el": "Ἄφλαστον & πηδάλιον",
+        "en": "Aphlaston & steering oar"
+      },
+      "text": {
+        "el": "Η πρύμνη υψώνεται και καμπυλώνει στο άφλαστο· τα πηδάλια, ένα σε κάθε πλευρά, κυβερνούν το σκαρί.",
+        "en": "The stern rises and curls into the aphlaston; the steering oars, one on each side, guide the hull."
+      }
+    },
+    {
+      "title": {
+        "el": "Από την Κόρινθο στην Αθήνα",
+        "en": "From Corinth to Athens"
+      },
+      "text": {
+        "el": "Μπορεί η Κόρινθος να «γέννησε» την τριήρη· από τους Αθηναίους όμως εξελίσσεται και φτάνει στο απόγειό της — ευκινησία, ταχύτητα, ισχύς και ομορφιά.",
+        "en": "Corinth may have given birth to the trireme, but Athens brought it to its height — agility, speed, strength and beauty."
+      }
+    },
+    {
+      "title": {
+        "el": "Η Σαλαμίνα, σε κλίμακα",
+        "en": "Salamis, to scale"
+      },
+      "text": {
+        "el": "Η αναπαράσταση της ναυμαχίας της Σαλαμίνας —πάνω από 150 μινιατούρες σε ανάγλυφο των στενών— φιλοξενείται μόνιμα στο Πολεμικό Μουσείο Αθηνών.",
+        "en": "His recreation of the Battle of Salamis — over 150 miniatures on a relief of the straits — is on permanent display at the War Museum of Athens."
+      }
+    }
+  ],
+  "xsecCaption": {
+    "el": "Εγκάρσια τομή — κατά τις ιστορικές πηγές",
+    "en": "Cross-section — after the historical sources"
+  },
+  "tiers": [
+    {
+      "n": 62,
+      "el": "Θρανῖται",
+      "en": "Thranites"
+    },
+    {
+      "n": 54,
+      "el": "Ζυγῖται",
+      "en": "Zygites"
+    },
+    {
+      "n": 54,
+      "el": "Θαλαμῖται",
+      "en": "Thalamites"
+    }
+  ],
+  "facts": [
+    {
+      "v": "2,50 × 5,50",
+      "u": {
+        "el": "μέτρα",
+        "en": "metres"
+      }
+    },
+    {
+      "v": "150+",
+      "u": {
+        "el": "μινιατούρες",
+        "en": "miniatures"
+      }
+    }
+  ]
+}

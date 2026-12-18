@@ -1,0 +1,28 @@
+{
+  "title": "Η επίσκεψη της Προέδρου της Δημοκρατίας",
+  "titleEn": "A visit from the President of the Republic",
+  "year": "2021",
+  "order": 2,
+  "kind": "honour",
+  "text": {
+    "el": "Η Πρόεδρος Κατερίνα Σακελλαροπούλου τιμά τη συλλογή — ο τρίτος Πρόεδρος της Δημοκρατίας σε εκθέσεις των έργων του.",
+    "en": "President Katerina Sakellaropoulou honours the collection — the third President of the Republic to attend exhibitions of his work."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2021-proedros/prints/0/image.webp",
+      "caption": {
+        "el": "Η Πρόεδρος της Δημοκρατίας στη συλλογή",
+        "en": "The President at the collection"
+      }
+    },
+    {
+      "image": "/src/assets/log/2021-proedros/prints/1/image.webp",
+      "caption": {
+        "el": "Με την Πρόεδρο Κατερίνα Σακελλαροπούλου",
+        "en": "With President Katerina Sakellaropoulou"
+      }
+    }
+  ]
+}

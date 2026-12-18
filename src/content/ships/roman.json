@@ -1,0 +1,61 @@
+{
+  "name": "Ρωμαϊκή Γαλέρα",
+  "nameEn": "Roman Galley",
+  "short": {
+    "el": "Ρωμαϊκή γαλέρα",
+    "en": "Roman galley"
+  },
+  "era": {
+    "el": "180 π.Χ.",
+    "en": "180 BC"
+  },
+  "text": {
+    "el": "Με το περίφημο corvus —την κινητή γέφυρα της πλώρης— οι Ρωμαίοι μετέτρεψαν τη ναυμαχία σε πεζομαχία.",
+    "en": "With the famous corvus — a boarding bridge at the bow — Rome turned the sea battle into a land battle."
+  },
+  "spec": {
+    "el": "180 × 70 × 70 cm",
+    "en": "180 × 70 × 70 cm"
+  },
+  "facts": [
+    {
+      "k": {
+        "el": "Εποχή",
+        "en": "Period"
+      },
+      "v": {
+        "el": "180 π.Χ.",
+        "en": "180 BC"
+      }
+    },
+    {
+      "k": {
+        "el": "Καινοτομία",
+        "en": "Innovation"
+      },
+      "v": {
+        "el": "Corvus — γέφυρα επιβίβασης",
+        "en": "Corvus — boarding bridge"
+      }
+    },
+    {
+      "k": {
+        "el": "Ομοίωμα",
+        "en": "Model"
+      },
+      "v": {
+        "el": "180 × 70 × 70 cm",
+        "en": "180 × 70 × 70 cm"
+      }
+    }
+  ],
+  "more": {
+    "el": "Αντίγραφο των ελληνιστικών και καρχηδονιακών πλοίων. Το corvus καρφωνόταν στο αντίπαλο κατάστρωμα και δημιουργούσε «σταθερό έδαφος» για τους λεγεωνάριους — ώσπου η Μεσόγειος έγινε Ρωμαϊκή λίμνη.",
+    "en": "A copy of Hellenistic and Carthaginian ships. The corvus spiked into the enemy deck, making “solid ground” for the legionaries — until the Mediterranean became a Roman lake."
+  },
+  "gallery": [
+    "/src/assets/ships/roman/gallery/0.webp",
+    "/src/assets/ships/roman/gallery/1.webp",
+    "/src/assets/ships/roman/gallery/2.webp"
+  ]
+}

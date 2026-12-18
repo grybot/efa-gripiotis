@@ -1,0 +1,64 @@
+{
+  "name": "Αθηναϊκή Τριήρης",
+  "nameEn": "Athenian Trireme",
+  "short": {
+    "el": "Τριήρης",
+    "en": "Trireme"
+  },
+  "era": {
+    "el": "5ος αι. π.Χ.",
+    "en": "5th c. BC"
+  },
+  "text": {
+    "el": "Τα «ξύλινα τείχη» που κέρδισαν τη Σαλαμίνα το 480 π.Χ. — «το αριστούργημα της αρχαίας ελληνικής ναυπηγικής».",
+    "en": "The “wooden walls” that won Salamis in 480 BC — “the masterpiece of ancient Greek shipbuilding”."
+  },
+  "spec": {
+    "el": "",
+    "en": ""
+  },
+  "facts": [
+    {
+      "k": {
+        "el": "Εποχή",
+        "en": "Period"
+      },
+      "v": {
+        "el": "5ος αι. π.Χ.",
+        "en": "5th c. BC"
+      }
+    },
+    {
+      "k": {
+        "el": "Κουπιά",
+        "en": "Oars"
+      },
+      "v": {
+        "el": "Τρεις σειρές",
+        "en": "Three tiers"
+      }
+    },
+    {
+      "k": {
+        "el": "Ορόσημο",
+        "en": "Landmark"
+      },
+      "v": {
+        "el": "Σαλαμίνα, 480 π.Χ.",
+        "en": "Salamis, 480 BC"
+      }
+    }
+  ],
+  "more": {
+    "el": "Εξέλιξη της πεντηκοντόρου και της διήρους. Άγρυπνοι φύλακες των θαλασσών, οι τριήρεις έκαναν ασφαλείς τους εμπορικούς δρόμους των ελληνικών ιδεών και προϊόντων σε όλο τον τότε γνωστό κόσμο.",
+    "en": "The evolution of the pentekontoros and the bireme. Sleepless guardians of the seas, the triremes kept safe the trade routes of Greek ideas and goods across the known world."
+  },
+  "gallery": [
+    "/src/assets/ships/trireme/gallery/0.webp",
+    "/src/assets/ships/trireme/gallery/1.webp",
+    "/src/assets/ships/trireme/gallery/2.webp",
+    "/src/assets/ships/trireme/gallery/3.webp",
+    "/src/assets/ships/trireme/gallery/4.webp",
+    "/src/assets/ships/trireme/gallery/5.webp"
+  ]
+}

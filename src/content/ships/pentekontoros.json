@@ -1,0 +1,62 @@
+{
+  "name": "Πεντηκόντορος",
+  "nameEn": "Pentekontoros",
+  "short": {
+    "el": "Πεντηκόντορος",
+    "en": "Pentekontoros"
+  },
+  "era": {
+    "el": "Αρχαϊκή εποχή",
+    "en": "Archaic period"
+  },
+  "text": {
+    "el": "Ανοικτό, άφρακτο σκαρί χωρίς κατάστρωμα, με στενόμακρη γάστρα, καμπύλη πρύμνη και υπερυψωμένη κάθετη πλώρη.",
+    "en": "An open, undecked hull — long and narrow, with a curved stern and a tall, upright bow."
+  },
+  "spec": {
+    "el": "Βάση 200 × 90 × 70 cm",
+    "en": "Base 200 × 90 × 70 cm"
+  },
+  "facts": [
+    {
+      "k": {
+        "el": "Εποχή",
+        "en": "Period"
+      },
+      "v": {
+        "el": "Αρχαϊκή",
+        "en": "Archaic"
+      }
+    },
+    {
+      "k": {
+        "el": "Κουπιά",
+        "en": "Oars"
+      },
+      "v": {
+        "el": "50 — 25 ανά πλευρά",
+        "en": "50 — 25 a side"
+      }
+    },
+    {
+      "k": {
+        "el": "Ομοίωμα",
+        "en": "Model"
+      },
+      "v": {
+        "el": "Βάση 200 × 90 × 70 cm",
+        "en": "Base 200 × 90 × 70 cm"
+      }
+    }
+  ],
+  "more": {
+    "el": "Πρώτα τοποθετούνταν η τρόπιδα, η στείρα και το ποδόστημα, έπειτα οι νομείς και στο τέλος το πέτσωμα. Τα ζυγά έδεναν τα τοιχώματα — και συχνά ήταν τα καθίσματα των κωπηλατών.",
+    "en": "First came the keel, stem and sternpost, then the frames, and last the planking. The cross-beams tied the sides together — and were often the rowers’ seats."
+  },
+  "gallery": [
+    "/src/assets/ships/pentekontoros/gallery/0.webp",
+    "/src/assets/ships/pentekontoros/gallery/1.webp",
+    "/src/assets/ships/pentekontoros/gallery/2.webp",
+    "/src/assets/ships/pentekontoros/gallery/3.webp"
+  ]
+}

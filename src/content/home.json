@@ -1,0 +1,187 @@
+{
+  "kicker": {
+    "el": "Μουσείο Μικροναυπηγικής Τέχνης · Νίκαια, Πειραιάς",
+    "en": "Museum of Micro-shipbuilding Art · Nikaia, Piraeus"
+  },
+  "titleLines": [
+    {
+      "el": "Ταξίδι στα",
+      "en": "A Journey on"
+    },
+    {
+      "el": "Κύματα",
+      "en": "the Waves"
+    },
+    {
+      "el": "της Ιστορίας",
+      "en": "of History"
+    }
+  ],
+  "lede": {
+    "el": "Πλοία-σταθμοί της ναυσιπλοΐας, από το Μινωικό πλοίο ως την κορβέτα του 1821 — μικροναυπηγημένα από τον Ευάγγελο Γρυπιώτη, με απόλυτο σεβασμό στην ιστορική τεκμηρίωση.",
+    "en": "Landmark ships in the history of navigation, from the Minoan ship to the corvette of 1821 — built in miniature by Evangelos Grypiotis, with absolute respect for the historical record."
+  },
+  "cta": {
+    "el": "Δείτε τον στόλο",
+    "en": "Explore the fleet"
+  },
+  "cue": {
+    "el": "Κυλήστε — και η τριήρης κωπηλατεί",
+    "en": "Scroll — and the trireme rows"
+  },
+  "coords": {
+    "el": "37°56′Β 23°34′Α — Στενά της Σαλαμίνας, 480 π.Χ.",
+    "en": "37°56′N 23°34′E — Straits of Salamis, 480 BC"
+  },
+  "plate": {
+    "el": "Αθηναϊκή Τριήρης · Συλλογή Γρυπιώτη",
+    "en": "Athenian Trireme · Grypiotis Collection"
+  },
+  "notes": [
+    {
+      "term": "Ἔμβολον",
+      "note": {
+        "el": "χάλκινο έμβολο στην ίσαλο",
+        "en": "bronze ram at the waterline"
+      },
+      "x": 1.6,
+      "y": 83,
+      "lx": -5,
+      "ly": 70
+    },
+    {
+      "term": "Ὀφθαλμός",
+      "note": {
+        "el": "το «μάτι» της πλώρης",
+        "en": "the watchful eye of the prow"
+      },
+      "x": 8.1,
+      "y": 78,
+      "lx": -5,
+      "ly": 56
+    },
+    {
+      "term": "Ἱστίον",
+      "note": {
+        "el": "το κύριο πανί",
+        "en": "the mainsail"
+      },
+      "x": 48.4,
+      "y": 24,
+      "lx": 57,
+      "ly": 10
+    },
+    {
+      "term": "Κῶπαι",
+      "note": {
+        "el": "τρεις σειρές κωπηλατών",
+        "en": "three tiers of oarsmen"
+      },
+      "x": 66,
+      "y": 80,
+      "lx": 70.5,
+      "ly": 60
+    },
+    {
+      "term": "Ἄφλαστον",
+      "note": {
+        "el": "το κόσμημα της πρύμνης",
+        "en": "the ornament of the stern"
+      },
+      "x": 93.6,
+      "y": 52,
+      "lx": 84,
+      "ly": 30
+    }
+  ],
+  "marquee": [
+    {
+      "el": "Μινωικό πλοίο",
+      "en": "Minoan ship"
+    },
+    {
+      "el": "Πεντηκόντορος",
+      "en": "Pentekontoros"
+    },
+    {
+      "el": "Τριήρης",
+      "en": "Trireme"
+    },
+    {
+      "el": "Πολυήρης",
+      "en": "Polyreme"
+    },
+    {
+      "el": "Ρωμαϊκή γαλέρα",
+      "en": "Roman galley"
+    },
+    {
+      "el": "Δρόμων",
+      "en": "Dromon"
+    },
+    {
+      "el": "Μπρίκι",
+      "en": "Brig"
+    },
+    {
+      "el": "Κορβέτα",
+      "en": "Corvette"
+    }
+  ],
+  "chaptersEyebrow": {
+    "el": "Τα κεφάλαια της συλλογής",
+    "en": "Chapters of the collection"
+  },
+  "chapters": {
+    "craft": {
+      "title": {
+        "el": "Η Τέχνη",
+        "en": "The Craft"
+      },
+      "text": {
+        "el": "Μελέτη, μεράκι και υπομονή: η φιλοσοφία πίσω από κάθε σκαρί.",
+        "en": "Study, devotion and patience: the philosophy behind every hull."
+      }
+    },
+    "fleet": {
+      "title": {
+        "el": "Ο Στόλος",
+        "en": "The Fleet"
+      },
+      "text": {
+        "el": "Από το Μινωικό πλοίο ως την κορβέτα του 1821, σε ένα ταξίδι από την αυγή ως τη νύχτα.",
+        "en": "From the Minoan ship to the corvette of 1821 — a voyage from dawn to night."
+      }
+    },
+    "trireme": {
+      "title": {
+        "el": "Η Τριήρης",
+        "en": "The Trireme"
+      },
+      "text": {
+        "el": "Από το σχέδιο στο σκαρί: η ανατομία της Αθηναϊκής τριήρους.",
+        "en": "From drawing to hull: the anatomy of the Athenian trireme."
+      }
+    },
+    "maker": {
+      "title": {
+        "el": "Ο Δημιουργός",
+        "en": "The Maker"
+      },
+      "text": {
+        "el": "Σαράντα χρόνια, είκοσι εκθέσεις, τιμές από την Ακαδημία Αθηνών ως την Ιαπωνία.",
+        "en": "Forty years, twenty exhibitions, honours from the Academy of Athens to Japan."
+      }
+    },
+    "contact": {
+      "title": {
+        "el": "Επικοινωνία",
+        "en": "Contact"
+      },
+      "text": {
+        "el": "Η συλλογή παραχωρείται αφιλοκερδώς σε πολιτιστικούς φορείς και σχολεία.",
+        "en": "The collection is lent free of charge to cultural institutions and schools."
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "«Έλληνες Αείναυτες»",
+  "titleEn": "“Aeinautes: The Greeks and the Sea”",
+  "year": "2016",
+  "order": 1,
+  "kind": "film",
+  "text": {
+    "el": "Η σειρά ντοκιμαντέρ του Καναλιού της Βουλής του αφιερώνει επεισόδιο. Από την ίδια χρονιά είναι ιστορικός συνεργάτης της εκπομπής «Μηχανή του Χρόνου».",
+    "en": "The Hellenic Parliament TV documentary series devotes an episode to his work. From the same year he is a historical contributor to the show “Time Machine”."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2016-aeinaftes/prints/0/image.webp",
+      "caption": {
+        "el": "«Έλληνες Αείναυτες», Κανάλι της Βουλής",
+        "en": "“Aeinautes”, Hellenic Parliament TV"
+      }
+    },
+    {
+      "image": "/src/assets/log/2016-aeinaftes/prints/1/image.webp",
+      "caption": {
+        "el": "Στο ντοκιμαντέρ",
+        "en": "In the documentary"
+      }
+    }
+  ]
+}

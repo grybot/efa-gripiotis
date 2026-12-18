@@ -1,0 +1,21 @@
+{
+  "title": "Βραβείο της Ακαδημίας Αθηνών",
+  "titleEn": "Academy of Athens Prize",
+  "year": "2013",
+  "order": 1,
+  "kind": "prize",
+  "text": {
+    "el": "Τάξη Θετικών Επιστημών, για τη δίτομη μελέτη του στην ιστορία της ναυσιπλοΐας.",
+    "en": "Class of Positive Sciences, for his two-volume study of the history of navigation."
+  },
+  "stele": true,
+  "prints": [
+    {
+      "image": "/src/assets/log/2013-akadimia-athinon/prints/0/image.webp",
+      "caption": {
+        "el": "Ακαδημία Αθηνών, Δεκέμβριος 2013",
+        "en": "Academy of Athens, December 2013"
+      }
+    }
+  ]
+}

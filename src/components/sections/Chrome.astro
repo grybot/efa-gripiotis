@@ -1,0 +1,57 @@
+---
+import TriremeLine from '../TriremeLine.astro';
+import EraShip from '../EraShip.astro';
+import {
+  caps, site, nav, ui, hero, marquee, craft, fleet, voyage, anatomy, maker, log, contact, footer, chapters,
+  type Lang,
+} from '../../data/content';
+import { D, CUT, pic, waves, wavesFill, WAVE_UNITS, words, allShips } from '../../lib/page';
+import { routes, order, type PageKey } from '../../lib/routes';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+}
+const { lang, page = 'home' } = Astro.props;
+const t = (v: { el: string; en: string }) => v[lang];
+const home = routes.home[lang];
+const otherLang = lang === 'el' ? 'en' : 'el';
+const other = routes[page][otherLang];
+const fmtYear = (n: number) => (lang === 'el' ? n.toLocaleString('el-GR') : n.toLocaleString('en-GB'));
+const label = (k: string) => t(nav.find((n) => n.id === k)!.label);
+---
+
+<a class="skip" href="#main">{t(ui.skip)}</a>
+
+<header class="nav" data-nav>
+  <a class="nav__brand" href={home} aria-label={t(site.title)}>
+    <span class="nav__mark" aria-hidden="true"></span>
+    <span class="nav__name">{t(site.name)}</span>
+  </a>
+  <nav class="nav__links" aria-label={t(ui.menu)}>
+    {order.map((k) => <a href={routes[k][lang]} aria-current={k === page ? 'page' : undefined} class:list={{ 'is-active': k === page }}>{label(k)}</a>)}
+  </nav>
+  <a class="nav__lang" href={other} hreflang={otherLang} lang={otherLang} aria-label={t(ui.langSwitch)}>{t(ui.langShort)}</a>
+  <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+    <span class="nav__menu-label">{t(ui.menu)}</span>
+    <span class="nav__menu-icon" aria-hidden="true"><i></i><i></i></span>
+  </button>
+</header>
+
+<div class="menu" id="menu" data-menu hidden>
+  <nav aria-label={t(ui.menu)}>
+    <ol>
+      {order.map((k) => (
+        <li>
+          <a href={routes[k][lang]} aria-current={k === page ? 'page' : undefined}>
+            <span class="menu__num">{chapters.items[k].num}</span>
+            {label(k)}
+          </a>
+        </li>
+      ))}
+    </ol>
+  </nav>
+  <a class="menu__lang" href={other} hreflang={otherLang} lang={otherLang}>{t(ui.langSwitch)}</a>
+</div>
+
+<div class="progress" aria-hidden="true"><span data-progress></span></div>

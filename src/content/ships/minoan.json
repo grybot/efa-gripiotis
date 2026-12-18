@@ -1,0 +1,62 @@
+{
+  "name": "Μινωικό–Θηραϊκό πλοίο",
+  "nameEn": "Minoan–Theran ship",
+  "short": {
+    "el": "Μινωικό",
+    "en": "Minoan"
+  },
+  "era": {
+    "el": "~1500 π.Χ.",
+    "en": "c. 1500 BC"
+  },
+  "text": {
+    "el": "Καμπυλωτό, θαλασσοπόρο σκαρί, κωπήλατο και ιστιοφόρο. Με τέτοια πλοία η Κρήτη του Μίνωα έγινε πανίσχυρη θαλασσοκράτειρα δύναμη.",
+    "en": "A curved, sea-going hull, both oared and sailed. Ships like this made the Crete of Minos a mighty sea power."
+  },
+  "spec": {
+    "el": "",
+    "en": ""
+  },
+  "facts": [
+    {
+      "k": {
+        "el": "Εποχή",
+        "en": "Period"
+      },
+      "v": {
+        "el": "~1500 π.Χ.",
+        "en": "c. 1500 BC"
+      }
+    },
+    {
+      "k": {
+        "el": "Πρόωση",
+        "en": "Propulsion"
+      },
+      "v": {
+        "el": "Κουπιά & πανί",
+        "en": "Oars & sail"
+      }
+    },
+    {
+      "k": {
+        "el": "Χαρακτήρας",
+        "en": "Character"
+      },
+      "v": {
+        "el": "Θαλασσοπόρο",
+        "en": "Sea-going"
+      }
+    }
+  ],
+  "more": {
+    "el": "Τα πληρώματα αυτά αποτελούνταν από ελεύθερους άντρες, που κωπηλατούσαν, χειρίζονταν τα ιστία και μάχονταν με μεγάλη ενεργητικότητα. Το θαλασσινό κράτος του Μίνωα έγινε πανίσχυρη δύναμη — με τραγικό όμως επίλογο.",
+    "en": "Their crews were free men, who rowed, handled the sails and fought with great energy. The sea-state of Minos became a mighty power — though fate reserved for it a tragic epilogue."
+  },
+  "gallery": [
+    "/src/assets/ships/minoan/gallery/0.webp",
+    "/src/assets/ships/minoan/gallery/1.webp",
+    "/src/assets/ships/minoan/gallery/2.webp",
+    "/src/assets/ships/minoan/gallery/3.webp"
+  ]
+}

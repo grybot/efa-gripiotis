@@ -1,0 +1,157 @@
+---
+import TriremeLine from '../TriremeLine.astro';
+import EraShip from '../EraShip.astro';
+import {
+  caps, site, nav, ui, hero, marquee, craft, fleet, voyage, anatomy, maker, log, contact, footer, chapters,
+  dossier, dossierUi,
+  type Lang,
+} from '../../data/content';
+import { D, CUT, pic, waves, wavesFill, WAVE_UNITS, words, allShips } from '../../lib/page';
+import { routes, order, type PageKey } from '../../lib/routes';
+import { picture } from '../../lib/media';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+}
+const { lang, page = 'home' } = Astro.props;
+const t = (v: { el: string; en: string }) => v[lang];
+const home = routes.home[lang];
+const otherLang = lang === 'el' ? 'en' : 'el';
+const other = routes[page][otherLang];
+const fmtYear = (n: number) => (lang === 'el' ? n.toLocaleString('el-GR') : n.toLocaleString('en-GB'));
+const label = (k: string) => t(nav.find((n) => n.id === k)!.label);
+/** each ship's gallery: large views + small thumbnails, resolved from the CMS paths */
+const galleries = Object.fromEntries(
+  await Promise.all(
+    allShips.map(async (s) => [
+      s.id,
+      await Promise.all(
+        (dossier[s.id]?.gallery ?? []).map(async (g) => ({ big: await picture(g), thumb: (await picture(g, [240])).src })),
+      ),
+    ]),
+  ),
+);
+---
+
+  <!-- ───────────── Βʹ Fleet — the procession of the centuries ───────────── -->
+  <section class="voyage" data-theme="dark" id="fleet" aria-labelledby="fleet-title" data-voyage>
+    <div class="tide" data-tide aria-hidden="true"><svg viewBox="0 0 5600 100"><path d={wavesFill(56, 1, 50, 50)} /></svg></div>
+    <div class="voyage__sky" aria-hidden="true">
+      <span class="voyage__stars"></span>
+      <span class="voyage__sun" data-sun></span>
+      <span class="voyage__moon" data-moon></span>
+    </div>
+    <svg class="voyage__swell" aria-hidden="true" viewBox="0 0 3920 60" data-sea="0.5"><path d={waves(56, 0.7, 40)} /></svg>
+
+    <div class="voyage__track voyage__track--back" data-voyage-track aria-hidden="true">
+      <div class="voyage__lead"></div>
+      {allShips.map((s) => {
+        const c = CUT[s.img!];
+        return (
+          <div class="vstop">
+            <span class="vstop__mark" style={`--chars:${t(s.era).length}`} data-vmark>{t(s.era)}</span>
+            <img class="vstop__ship" src={`/img/fleet/${s.img}-800.webp`} srcset={`/img/fleet/${s.img}-800.webp 800w, /img/fleet/${s.img}-1500.webp 1500w`} sizes="(min-width: 900px) 42vw, 90vw" width={c.w} height={c.h} alt="" loading="lazy" decoding="async" style={`--keel:${c.keel};--ar:${(c.w / c.h).toFixed(3)}`} data-vship />
+          </div>
+        );
+      })}
+      <div class="vstop vstop--next">
+        <span class="vstop__mark" style={`--chars:${t(fleet.next.era).length}`} data-vmark>{t(fleet.next.era)}</span>
+        <div class="vstop__draft"><EraShip era={8} /><span class="vstop__stamp">{caps(t(fleet.next.label))}</span></div>
+      </div>
+    </div>
+
+    <div class="voyage__sea" aria-hidden="true">
+      <svg class="voyage__waves" viewBox="0 0 5600 440" data-sea="0.8"><path class="sea__fill" d={wavesFill(56, 1, 40, 400)} /><path d={waves(56, 1, 40)} /></svg>
+    </div>
+
+    <div class="voyage__track voyage__track--front" data-voyage-track>
+      <header class="voyage__lead voyage__intro">
+        <p class="eyebrow"><span class="eyebrow__num">{fleet.num}</span>{caps(t(fleet.eyebrow))}</p>
+        <h2 class="h2" id="fleet-title">{t(fleet.title)}</h2>
+        <p class="voyage__lede">{t(fleet.intro)}</p>
+        <p class="voyage__hint"><svg viewBox="0 0 120 12" aria-hidden="true"><path d="M0 6h116M110 1l7 5-7 5" /></svg>{t(voyage.hint)}</p>
+      </header>
+      {allShips.map((s, i) => {
+        const c = CUT[s.img!];
+        return (
+          <article class="vstop" aria-labelledby={`ship-${s.id}`} data-vstop>
+            <img class="vstop__reflection" src={`/img/fleet/${s.img}-800.webp`} alt="" aria-hidden="true" loading="lazy" decoding="async" style={`--keel:${c.keel};--ar:${(c.w / c.h).toFixed(3)}`} />
+            <img class="vstop__a11y" src={`/img/fleet/${s.img}-800.webp`} alt={t(s.name)} loading="lazy" />
+            <div class="vstop__plaque">
+              <p class="vstop__meta"><span>Nº {String(i + 1).padStart(2, '0')}</span><span class="vstop__era">{caps(t(s.era))}</span></p>
+              <h3 class="vstop__name" id={`ship-${s.id}`}>{t(s.name)}</h3>
+              <p class="vstop__text">{t(s.text)}</p>
+              <ul class="vstop__facts">
+                {dossier[s.id]?.facts.slice(1).map((f) => <li>{t(f.v)}</li>)}
+              </ul>
+              <button type="button" class="vstop__open" data-open-dossier={s.id} aria-haspopup="dialog">
+                {t(dossierUi.open)}<span aria-hidden="true">+</span>
+              </button>
+            </div>
+          </article>
+        );
+      })}
+      <article class="vstop vstop--next" aria-labelledby="ship-next" data-vstop>
+        <div class="vstop__plaque">
+          <p class="vstop__meta"><span>Nº {String(allShips.length + 1).padStart(2, '0')}</span><span class="vstop__era">{caps(t(fleet.next.era))}</span></p>
+          <h3 class="vstop__name" id="ship-next">{t(fleet.next.name)}</h3>
+          <p class="vstop__text">{t(fleet.next.text)}</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="route" data-route role="slider" tabindex="0" aria-label={t(voyage.route)} aria-valuemin="1" aria-valuemax={allShips.length + 1} aria-valuenow="1" aria-valuetext={voyage.names[lang][0]}>
+      <div class="route__line" aria-hidden="true"></div>
+      <ol class="route__eras">
+        {voyage.names[lang].map((n, i) => (
+          <li style={`--i:${i}`}><button type="button" class="route__era" data-era={i} tabindex="-1">{n}</button></li>
+        ))}
+      </ol>
+      <div class="route__ship" data-route-ship aria-hidden="true">
+        <span class="route__name" data-route-name>{voyage.names[lang][0]}</span>
+        <EraShip />
+      </div>
+    </div>
+    <template data-era-names>{JSON.stringify(voyage.names[lang])}</template>
+    {allShips.map((s, i) => {
+      const d = dossier[s.id];
+      return (
+        <dialog class="dossier" id={`dossier-${s.id}`} aria-labelledby={`dossier-${s.id}-title`} data-dossier data-lenis-prevent>
+          <div class="dossier__inner">
+            <div class="dossier__media">
+              <div class="dossier__stage">
+                {galleries[s.id].map((g, j) => {
+                  const ph = g.big;
+                  return <img class:list={['dossier__img', { 'is-on': j === 0 }]} src={ph.src} srcset={ph.srcset} sizes="(min-width: 900px) 58vw, 100vw" width={ph.width} height={ph.height} alt={`${t(s.name)} — ${j + 1}/${d.gallery.length}`} loading="lazy" decoding="async" data-dossier-img />;
+                })}
+              </div>
+              {d.gallery.length > 1 && (
+                <div class="dossier__thumbs" role="group" aria-label={t(dossierUi.photos)}>
+                  {galleries[s.id].map((g, j) => (
+                    <button type="button" class="dossier__thumb" aria-pressed={j === 0 ? 'true' : 'false'} aria-label={`${j + 1}`} data-dossier-thumb>
+                      <img src={g.thumb} alt="" loading="lazy" decoding="async" />
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+            <div class="dossier__text">
+              <p class="vstop__meta"><span>Nº {String(i + 1).padStart(2, '0')}</span><span class="vstop__era">{caps(t(s.era))}</span></p>
+              <h2 class="dossier__title" id={`dossier-${s.id}-title`}>{t(s.name)}</h2>
+              <p class="dossier__lede">{t(s.text)}</p>
+              {d.more && <p class="dossier__more">{t(d.more)}</p>}
+              <dl class="dossier__facts">
+                {d.facts.map((f) => (
+                  <div><dt>{t(f.k)}</dt><dd>{t(f.v)}</dd></div>
+                ))}
+              </dl>
+            </div>
+            <button type="button" class="dossier__close" autofocus aria-label={t(dossierUi.close)} data-dossier-close>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg>
+            </button>
+          </div>
+        </dialog>
+      );
+    })}
+  </section>

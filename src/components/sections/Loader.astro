@@ -1,0 +1,33 @@
+---
+import TriremeLine from '../TriremeLine.astro';
+import EraShip from '../EraShip.astro';
+import {
+  caps, site, nav, ui, hero, marquee, craft, fleet, voyage, anatomy, maker, log, contact, footer, chapters,
+  type Lang,
+} from '../../data/content';
+import { D, CUT, pic, waves, wavesFill, WAVE_UNITS, words, allShips } from '../../lib/page';
+import { routes, order, type PageKey } from '../../lib/routes';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+}
+const { lang, page = 'home' } = Astro.props;
+const t = (v: { el: string; en: string }) => v[lang];
+const home = routes.home[lang];
+const otherLang = lang === 'el' ? 'en' : 'el';
+const other = routes[page][otherLang];
+const fmtYear = (n: number) => (lang === 'el' ? n.toLocaleString('el-GR') : n.toLocaleString('en-GB'));
+const label = (k: string) => t(nav.find((n) => n.id === k)!.label);
+---
+
+<!-- ───────────── Loader ───────────── -->
+<div class="loader" data-loader aria-hidden="true">
+  <div class="loader__inner">
+    <span class="loader__logo" aria-hidden="true"></span>
+    <TriremeLine class="loader__ship" />
+    <svg class="loader__sea" viewBox="0 0 1000 40" preserveAspectRatio="none"><path d={waves(10, 1, 36)} /></svg>
+    <p class="loader__name">{caps(t(site.name))}</p>
+    <p class="loader__sub">{t(ui.loading)}</p>
+  </div>
+</div>

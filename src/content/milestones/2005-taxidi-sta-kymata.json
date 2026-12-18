@@ -1,0 +1,28 @@
+{
+  "title": "«Ταξίδι στα Κύματα της Ιστορίας»",
+  "titleEn": "“A Journey on the Waves of History”",
+  "year": "2005",
+  "order": 1,
+  "kind": "exhibition",
+  "text": {
+    "el": "Τα πλοία ανοίγουν για πρώτη φορά πανιά, σε έκθεση του Πολιτισμικού Οργανισμού του Δήμου Αθηναίων.",
+    "en": "The ships set sail for the first time, in an exhibition by the Cultural Organisation of the City of Athens."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2005-taxidi-sta-kymata/prints/0/image.webp",
+      "caption": {
+        "el": "«Ταξίδι στα Κύματα της Ιστορίας»",
+        "en": "“A Journey on the Waves of History”"
+      }
+    },
+    {
+      "image": "/src/assets/log/2005-taxidi-sta-kymata/prints/1/image.webp",
+      "caption": {
+        "el": "«Ο μικροναυπηγός της Ιστορίας!» — από τον Τύπο",
+        "en": "“The micro-shipbuilder of History!” — in the press"
+      }
+    }
+  ]
+}

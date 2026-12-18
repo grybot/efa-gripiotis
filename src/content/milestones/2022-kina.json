@@ -1,0 +1,28 @@
+{
+  "title": "Τιμή από τον Πρέσβη της Κίνας",
+  "titleEn": "Honoured by the Ambassador of China",
+  "year": "2022",
+  "order": 3,
+  "kind": "honour",
+  "text": {
+    "el": "Ο Πρέσβης Xiao Junzheng τιμά τη συλλογή. Συμφωνείται η κατασκευή ομοιώματος πλοίου της δυναστείας Χαν (206 π.Χ.–220 μ.Χ.), μήκους περίπου δύο μέτρων, για να παρουσιαστεί στην Ελλάδα και σε μουσεία της Κίνας.",
+    "en": "Ambassador Xiao Junzheng honours the collection. Agreement to build a model of a Han-dynasty ship (206 BC–AD 220), about two metres long, to be shown in Greece and in museums in China."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2022-kina/prints/0/image.webp",
+      "caption": {
+        "el": "Με τον Πρέσβη της Κίνας Xiao Junzheng",
+        "en": "With Chinese Ambassador Xiao Junzheng"
+      }
+    },
+    {
+      "image": "/src/assets/log/2022-kina/prints/1/image.webp",
+      "caption": {
+        "el": "Το πλοίο της δυναστείας Χαν",
+        "en": "The Han-dynasty ship"
+      }
+    }
+  ]
+}

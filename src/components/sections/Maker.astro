@@ -1,0 +1,49 @@
+---
+import TriremeLine from '../TriremeLine.astro';
+import EraShip from '../EraShip.astro';
+import {
+  caps, site, nav, ui, hero, marquee, craft, fleet, voyage, anatomy, maker, log, contact, footer, chapters,
+  type Lang,
+} from '../../data/content';
+import { D, CUT, pic, waves, wavesFill, WAVE_UNITS, words, allShips } from '../../lib/page';
+import { routes, order, type PageKey } from '../../lib/routes';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+}
+const { lang, page = 'home' } = Astro.props;
+const t = (v: { el: string; en: string }) => v[lang];
+const home = routes.home[lang];
+const otherLang = lang === 'el' ? 'en' : 'el';
+const other = routes[page][otherLang];
+const fmtYear = (n: number) => (lang === 'el' ? n.toLocaleString('el-GR') : n.toLocaleString('en-GB'));
+const label = (k: string) => t(nav.find((n) => n.id === k)!.label);
+---
+
+  <!-- ───────────── Δʹ Maker ───────────── -->
+  <section class="maker" data-theme="dark" id="maker" aria-labelledby="maker-title">
+    <div class="tide" data-tide aria-hidden="true"><svg viewBox="0 0 5600 100"><path d={wavesFill(56, 1, 50, 50)} /></svg></div>
+    <div class="wrap">
+      <div class="maker__grid">
+        <figure class="maker__portrait" data-reveal-img>
+          <img src="/img/workshop-1700.webp" width={D.workshop[0]} height={D.workshop[1]} alt={t(maker.portraitAlt)} loading="lazy" decoding="async" />
+        </figure>
+        <div class="maker__text">
+          <p class="eyebrow" data-reveal><span class="eyebrow__num">{maker.num}</span>{caps(t(maker.eyebrow))}</p>
+          <h2 class="maker__name" id="maker-title" data-split>{t(maker.name)}</h2>
+          <p class="maker__role" data-reveal>{caps(t(maker.role))}</p>
+          {maker.bio.map((b) => <p class="maker__p" data-reveal>{t(b)}</p>)}
+        </div>
+      </div>
+
+      <dl class="stats">
+        {maker.stats.map((s) => (
+          <div class="stat" data-reveal>
+            <dt>{t(s.label)}</dt>
+            <dd><span aria-hidden="true">{s.pre}</span><span data-count={s.v} data-locale={lang === 'el' ? 'el-GR' : 'en-GB'}>{fmtYear(s.v)}</span></dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </section>

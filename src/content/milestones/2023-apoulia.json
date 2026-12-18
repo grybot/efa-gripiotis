@@ -1,0 +1,28 @@
+{
+  "title": "Επίσκεψη από την Απουλία",
+  "titleEn": "A visit from Apulia",
+  "year": "2023",
+  "order": 1,
+  "kind": "visit",
+  "text": {
+    "el": "Ο Γενικός Διευθυντής Μουσείων και Βιβλιοθηκών της Απουλίας Luigi de Luca επισκέπτεται τη συλλογή, με πρόθεση να εκτεθεί σε αρχαιολογικούς χώρους και μουσεία της Ιταλίας. Το καλοκαίρι ξεναγεί κοινό στην έκθεση του χαράκτη Λυκούργου Κογεβίνα, στη Δημοτική Πινακοθήκη Νίκαιας.",
+    "en": "Luigi de Luca, Director General of Museums and Libraries of Apulia, visits the collection, hoping to show it at archaeological sites and museums in Italy. That summer he guides visitors through engraver Lykourgos Kogevinas’s exhibition at the Nikaia Municipal Gallery."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2023-apoulia/prints/0/image.webp",
+      "caption": {
+        "el": "Η επίσκεψη του Luigi de Luca",
+        "en": "Luigi de Luca’s visit"
+      }
+    },
+    {
+      "image": "/src/assets/log/2023-apoulia/prints/1/image.webp",
+      "caption": {
+        "el": "Ξενάγηση στη Δημοτική Πινακοθήκη Νίκαιας",
+        "en": "Guiding visitors at the Nikaia Municipal Gallery"
+      }
+    }
+  ]
+}

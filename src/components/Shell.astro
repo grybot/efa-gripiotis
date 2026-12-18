@@ -1,0 +1,23 @@
+---
+/** Page frame shared by every chapter: nav, main, next-chapter link, footer. */
+import Loader from './sections/Loader.astro';
+import Chrome from './sections/Chrome.astro';
+import NextChapter from './sections/NextChapter.astro';
+import Footer from './sections/Footer.astro';
+import type { Lang } from '../data/content';
+import type { PageKey } from '../lib/routes';
+
+interface Props {
+  lang: Lang;
+  page: PageKey;
+}
+const { lang, page } = Astro.props;
+---
+
+{page === 'home' && <Loader lang={lang} page={page} />}
+<Chrome lang={lang} page={page} />
+<main id="main" data-page={page}>
+  <slot />
+  {page !== 'home' && <NextChapter lang={lang} page={page} />}
+</main>
+<Footer lang={lang} page={page} />

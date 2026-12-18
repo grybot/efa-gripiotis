@@ -1,0 +1,84 @@
+{
+  "eyebrow": {
+    "el": "Η τέχνη",
+    "en": "The craft"
+  },
+  "title": {
+    "el": "Η τέχνη της Μικροναυπηγικής",
+    "en": "The Art of Micro-shipbuilding"
+  },
+  "intro": {
+    "el": "Η μικροναυπηγική —όρος που ο ίδιος καθιέρωσε ως μορφή τέχνης— απαιτεί υπομονή, μεράκι και κυρίως μελέτη: όχι μόνο των ναυπηγικών γραμμών κάθε τόπου και κάθε εποχής, αλλά και των ηθών, της καθημερινότητας και της ζωής των ναυτικών.",
+    "en": "Micro-shipbuilding — a term he himself established as an art form — demands patience, devotion and above all study: not only of the hull lines and building traditions of every place and age, but of the customs, the daily life and the hardships of the sailors themselves."
+  },
+  "statement": {
+    "el": "Ένα μικροναυπηγημένο σκαρί δεν μπορεί να είναι απλώς ένα κέλυφος. Οφείλει να γίνει ένα παράθυρο στον χρόνο.",
+    "en": "A ship built in miniature cannot be a mere shell. It must become a window in time."
+  },
+  "principles": [
+    {
+      "title": {
+        "el": "Ο εσωτερικός κόσμος",
+        "en": "The world within"
+      },
+      "text": {
+        "el": "Καμπίνες, αμπάρια, μαγειρεία, αποθήκες· εφόδια, έπιπλα, εμπορεύματα και χρηστικά αντικείμενα — από πρωτογενή κυρίως υλικά, όπως στο πραγματικό πλοίο.",
+        "en": "Cabins, holds, galleys and stores; provisions, furniture, cargo and everyday objects — made mostly of primary materials, as in the real ship."
+      }
+    },
+    {
+      "title": {
+        "el": "Κλίμακα ως το εκτόπισμα",
+        "en": "Scale, down to displacement"
+      },
+      "text": {
+        "el": "Ένα γνήσιο υπό κλίμακα αντίγραφο, του οποίου η κλίμακα δεν αφορά μόνο τις διαστάσεις, αλλά και το εκτόπισμά του.",
+        "en": "A true scale replica — whose scale governs not only its dimensions, but its displacement too."
+      }
+    },
+    {
+      "title": {
+        "el": "Να πλέει, όχι απλώς να επιπλέει",
+        "en": "Made to sail, not merely float"
+      },
+      "text": {
+        "el": "Ένα αντίγραφο με δυνατότητα πλεύσης. Όλα αυτά υπερδιπλασιάζουν πολλές φορές τον χρόνο κατασκευής — είναι όμως αδιαμφισβήτητα απαραίτητα.",
+        "en": "A replica able to sail. All this often more than doubles the time it takes to build a hull — yet it is, beyond question, indispensable."
+      }
+    }
+  ],
+  "figures": [
+    {
+      "image": "/src/assets/craft/figures/0/image.webp",
+      "caption": {
+        "el": "Στο εσωτερικό του Βυζαντινού Δρόμωνα",
+        "en": "Inside the Byzantine Dromon"
+      }
+    },
+    {
+      "image": "/src/assets/craft/figures/1/image.webp",
+      "caption": {
+        "el": "Λεπτομέρεια από το εσωτερικό του Βενετσιάνικου πλοίου",
+        "en": "Detail from the interior of the Venetian ship"
+      }
+    },
+    {
+      "image": "/src/assets/craft/figures/2/image.webp",
+      "caption": {
+        "el": "Αμφορείς, σχοινιά και εφόδια στο κατάστρωμα",
+        "en": "Amphorae, rope and stores on deck"
+      }
+    },
+    {
+      "image": "/src/assets/craft/figures/3/image.webp",
+      "caption": {
+        "el": "Λεπτομέρεια από το Μινωικό–Θηραϊκό πλοίο",
+        "en": "Detail from the Minoan–Theran ship"
+      }
+    }
+  ],
+  "quote": {
+    "el": "Τότε που ξύλινα σκαριά και ναύτες από ατσάλι όργωναν τις θάλασσες του κόσμου, γράφοντας Ιστορία.",
+    "en": "When wooden hulls and sailors of steel ploughed the seas of the world, writing History."
+  }
+}

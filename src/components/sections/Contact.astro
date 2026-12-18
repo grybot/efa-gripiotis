@@ -1,0 +1,50 @@
+---
+import TriremeLine from '../TriremeLine.astro';
+import EraShip from '../EraShip.astro';
+import {
+  caps, site, nav, ui, hero, marquee, craft, fleet, voyage, anatomy, maker, log, contact, footer, chapters,
+  type Lang,
+} from '../../data/content';
+import { D, CUT, pic, waves, wavesFill, WAVE_UNITS, words, allShips } from '../../lib/page';
+import { routes, order, type PageKey } from '../../lib/routes';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+}
+const { lang, page = 'home' } = Astro.props;
+const t = (v: { el: string; en: string }) => v[lang];
+const home = routes.home[lang];
+const otherLang = lang === 'el' ? 'en' : 'el';
+const other = routes[page][otherLang];
+const fmtYear = (n: number) => (lang === 'el' ? n.toLocaleString('el-GR') : n.toLocaleString('en-GB'));
+const label = (k: string) => t(nav.find((n) => n.id === k)!.label);
+---
+
+  <!-- ───────────── ΣΤʹ Contact ───────────── -->
+  <section class="contact" data-theme="dark" id="contact" aria-labelledby="contact-title">
+    <div class="tide" data-tide aria-hidden="true"><svg viewBox="0 0 5600 100"><path d={wavesFill(56, 1, 50, 50)} /></svg></div>
+    <div class="contact__chart" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="eyebrow" data-reveal><span class="eyebrow__num">{contact.num}</span>{caps(t(contact.eyebrow))}</p>
+      <h2 class="contact__title" id="contact-title" data-split>{t(contact.title)}</h2>
+      <div class="contact__grid">
+        <p class="contact__text" data-reveal>{t(contact.text)}</p>
+        <div class="contact__links">
+          <p class="contact__label">{caps(t(contact.write))}</p>
+          <a class="contact__mail" href={`mailto:${site.email}`}>{site.email}</a>
+          <p class="contact__label">{caps(t(contact.follow))}</p>
+          <p class="contact__row">
+            <a href={site.facebook} rel="noopener" target="_blank">Facebook ↗</a>
+            <a href={site.youtube} rel="noopener" target="_blank">YouTube ↗</a>
+          </p>
+          <p class="contact__label">{caps(t(contact.docs))}</p>
+          <p class="contact__row">
+            <a href={site.bioPdf} rel="noopener" target="_blank">{t(contact.bio)}</a>
+            <a href={site.cvPdf} rel="noopener" target="_blank">{t(contact.cv)}</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <TriremeLine class="contact__ship" />
+  </section>

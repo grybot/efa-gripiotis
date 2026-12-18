@@ -1,0 +1,92 @@
+{
+  "nav": {
+    "craft": {
+      "el": "Η Τέχνη",
+      "en": "The Craft"
+    },
+    "fleet": {
+      "el": "Ο Στόλος",
+      "en": "The Fleet"
+    },
+    "trireme": {
+      "el": "Τριήρης",
+      "en": "Trireme"
+    },
+    "maker": {
+      "el": "Ο Δημιουργός",
+      "en": "The Maker"
+    },
+    "log": {
+      "el": "Ημερολόγιο",
+      "en": "Logbook"
+    },
+    "contact": {
+      "el": "Επικοινωνία",
+      "en": "Contact"
+    }
+  },
+  "menu": {
+    "el": "Μενού",
+    "en": "Menu"
+  },
+  "close": {
+    "el": "Κλείσιμο",
+    "en": "Close"
+  },
+  "skip": {
+    "el": "Μετάβαση στο περιεχόμενο",
+    "en": "Skip to content"
+  },
+  "langSwitch": {
+    "el": "English",
+    "en": "Ελληνικά"
+  },
+  "langShort": {
+    "el": "EN",
+    "en": "ΕΛ"
+  },
+  "loading": {
+    "el": "Ο στόλος ανοίγει πανιά",
+    "en": "The fleet is setting sail"
+  },
+  "nextChapter": {
+    "el": "Επόμενο κεφάλαιο",
+    "en": "Next chapter"
+  },
+  "openChapter": {
+    "el": "Άνοιγμα κεφαλαίου",
+    "en": "Open chapter"
+  },
+  "voyageHint": {
+    "el": "Σύρετε το καράβι στη ρότα — ή κυλήστε",
+    "en": "Drag the ship along the route — or scroll"
+  },
+  "voyageRoute": {
+    "el": "Ρότα μέσα στους αιώνες",
+    "en": "Route through the centuries"
+  },
+  "dossierOpen": {
+    "el": "Ο φάκελος του πλοίου",
+    "en": "The ship’s file"
+  },
+  "dossierPhotos": {
+    "el": "Φωτογραφίες του ομοιώματος",
+    "en": "Photographs of the model"
+  },
+  "photoView": {
+    "el": "Προβολή φωτογραφίας",
+    "en": "View photograph"
+  },
+  "photoViewer": {
+    "el": "Φωτογραφία από το ημερολόγιο",
+    "en": "Photograph from the log"
+  },
+  "photoPrev": {
+    "el": "Προηγούμενη",
+    "en": "Previous"
+  },
+  "photoNext": {
+    "el": "Επόμενη",
+    "en": "Next"
+  }
+}

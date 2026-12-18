@@ -1,0 +1,62 @@
+{
+  "name": "Ελληνιστική Πολυήρης",
+  "nameEn": "Hellenistic Polyreme",
+  "short": {
+    "el": "Πολυήρης",
+    "en": "Polyreme"
+  },
+  "era": {
+    "el": "300–100 π.Χ.",
+    "en": "300–100 BC"
+  },
+  "text": {
+    "el": "Βαρύτερη και ψηλότερη, με ενισχυμένο σκαρί, πλατύ κατάστρωμα για μαχητές και βαλλιστικές μηχανές, και ψηλούς πύργους.",
+    "en": "Heavier and taller, with a reinforced hull, a broad deck for marines and artillery, and lofty fighting towers."
+  },
+  "spec": {
+    "el": "",
+    "en": ""
+  },
+  "facts": [
+    {
+      "k": {
+        "el": "Εποχή",
+        "en": "Period"
+      },
+      "v": {
+        "el": "300–100 π.Χ.",
+        "en": "300–100 BC"
+      }
+    },
+    {
+      "k": {
+        "el": "Οπλισμός",
+        "en": "Armament"
+      },
+      "v": {
+        "el": "Πύργοι, βαλλιστικές μηχανές",
+        "en": "Towers, artillery"
+      }
+    },
+    {
+      "k": {
+        "el": "Χρήση",
+        "en": "Use"
+      },
+      "v": {
+        "el": "Πόλεμος & ταξίδια ηγεμόνων",
+        "en": "War & royal voyages"
+      }
+    }
+  ],
+  "more": {
+    "el": "Η αύξηση της παρεξειρεσίας και του πλάτους επέτρεπε την επιβίβαση πολλών μάχιμων ανδρών. Από τους ψηλούς πύργους οι οπλίτες έπλητταν με ασφάλεια τα πληρώματα των χαμηλότερων αντίπαλων πλοίων.",
+    "en": "A wider outrigger and beam carried many marines aboard. From the tall towers, soldiers could strike safely at the crews of lower enemy ships."
+  },
+  "gallery": [
+    "/src/assets/ships/polyreme/gallery/0.webp",
+    "/src/assets/ships/polyreme/gallery/1.webp",
+    "/src/assets/ships/polyreme/gallery/2.webp",
+    "/src/assets/ships/polyreme/gallery/3.webp"
+  ]
+}

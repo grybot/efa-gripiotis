@@ -1,0 +1,81 @@
+---
+import TriremeLine from '../TriremeLine.astro';
+import EraShip from '../EraShip.astro';
+import {
+  caps, site, nav, ui, hero, marquee, craft, fleet, voyage, anatomy, maker, log, contact, footer, chapters,
+  type Lang,
+} from '../../data/content';
+import { D, CUT, pic, waves, wavesFill, WAVE_UNITS, words, allShips } from '../../lib/page';
+import { routes, order, type PageKey } from '../../lib/routes';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+}
+const { lang, page = 'home' } = Astro.props;
+const t = (v: { el: string; en: string }) => v[lang];
+const home = routes.home[lang];
+const otherLang = lang === 'el' ? 'en' : 'el';
+const other = routes[page][otherLang];
+const fmtYear = (n: number) => (lang === 'el' ? n.toLocaleString('el-GR') : n.toLocaleString('en-GB'));
+const label = (k: string) => t(nav.find((n) => n.id === k)!.label);
+---
+
+  <!-- ───────────── Γʹ Anatomy of a trireme ───────────── -->
+  <section class="anatomy" id="trireme" aria-labelledby="trireme-title" data-anatomy>
+    <div class="anatomy__pin">
+      <div class="anatomy__viewport">
+        <div class="anatomy__stage" data-anat-stage>
+          <img class="anatomy__lines" data-anat-lines src="/img/anatomy-lines-2000.webp" srcset="/img/anatomy-lines-2000.webp 2000w, /img/anatomy-lines-4000.webp 4000w" sizes="200vw" width="3830" height="1940" alt="" loading="lazy" decoding="async" />
+          <img class="anatomy__photo" data-anat-photo src="/img/anatomy-photo-2000.webp" srcset="/img/anatomy-photo-2000.webp 2000w, /img/anatomy-photo-4000.webp 4000w" sizes="200vw" width="3830" height="1940" alt={lang === 'el' ? 'Ομοίωμα Αθηναϊκής τριήρους της Συλλογής Γρυπιώτη, σε πλευρική άποψη.' : 'Model of an Athenian trireme from the Grypiotis Collection, in side view.'} loading="lazy" decoding="async" />
+          <span class="anatomy__scan" data-anat-scan aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <div class="anatomy__text">
+        <p class="eyebrow"><span class="eyebrow__num">{anatomy.num}</span>{caps(t(anatomy.eyebrow))}</p>
+        <div class="anatomy__steps">
+          {anatomy.steps.map((s, i) => (
+            <div class="anatomy__step" data-anat-step={i}>
+              {i === 0 ? <h2 class="h2" id="trireme-title">{t(s.title)}</h2> : <h3 class="h2">{t(s.title)}</h3>}
+              <p>{t(s.text)}</p>
+              {i === anatomy.steps.length - 1 && (
+                <dl class="facts">
+                  {anatomy.facts.map((f) => (
+                    <div><dt>{t(f.u)}</dt><dd>{f.v}</dd></div>
+                  ))}
+                </dl>
+              )}
+            </div>
+          ))}
+        </div>
+        <ol class="anatomy__dots" aria-hidden="true">
+          {anatomy.steps.map((_, i) => <li data-anat-dot={i}></li>)}
+        </ol>
+      </div>
+
+      <figure class="xsec" data-anat-xsec>
+        <svg viewBox="0 0 420 290" aria-hidden="true">
+          <path class="xsec__water" d="M0 236H420" />
+          <path class="xsec__hull" d="M92 92C92 188 140 258 210 266C280 258 328 188 328 92" />
+          <path class="xsec__hull" d="M70 92H350M36 80H92V98M384 80H328V98M210 92V266" />
+          {[0, 1].map((side) => (
+            <g transform={side ? 'translate(420 0) scale(-1 1)' : undefined}>
+              <g class="xsec__tier xsec__tier--1"><circle cx="300" cy="50" r="8" /><path d="M300 58L296 80M298 66L316 72L414 250" /></g>
+              <g class="xsec__tier xsec__tier--2"><circle cx="268" cy="104" r="8" /><path d="M268 112L264 134M266 120L286 126L404 262" /></g>
+              <g class="xsec__tier xsec__tier--3"><circle cx="238" cy="156" r="8" /><path d="M238 164L234 186M236 172L256 178L390 270" /></g>
+            </g>
+          ))}
+        </svg>
+        <figcaption>
+          <ul class="xsec__legend">
+            {anatomy.xsec.tiers.map((tr, i) => (
+              <li class={`xsec__key xsec__key--${i + 1}`}><span>{tr[lang]}</span><strong>{tr.n}</strong></li>
+            ))}
+            <li class="xsec__key xsec__key--sum"><span>=</span><strong>170</strong></li>
+          </ul>
+          <span class="xsec__caption">{t(anatomy.xsec.caption)}</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>

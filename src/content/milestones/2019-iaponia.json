@@ -1,0 +1,28 @@
+{
+  "title": "Μετάλλιο της Ακαδημίας Ακτοφυλακής της Ιαπωνίας",
+  "titleEn": "Medal of the Japan Coast Guard Academy",
+  "year": "2019",
+  "order": 1,
+  "kind": "honour",
+  "text": {
+    "el": "Για τα 120 χρόνια φιλίας Ελλάδας–Ιαπωνίας.",
+    "en": "Marking 120 years of Greece–Japan friendship."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2019-iaponia/prints/0/image.webp",
+      "caption": {
+        "el": "Με τους δόκιμους της Ακαδημίας Ακτοφυλακής της Ιαπωνίας",
+        "en": "With cadets of the Japan Coast Guard Academy"
+      }
+    },
+    {
+      "image": "/src/assets/log/2019-iaponia/prints/1/image.webp",
+      "caption": {
+        "el": "Το μετάλλιο",
+        "en": "The medal"
+      }
+    }
+  ]
+}

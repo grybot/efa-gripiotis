@@ -1,0 +1,66 @@
+{
+  "eyebrow": {
+    "el": "Ο δημιουργός",
+    "en": "The maker"
+  },
+  "name": {
+    "el": "Ευάγγελος Γρυπιώτης",
+    "en": "Evangelos Grypiotis"
+  },
+  "role": {
+    "el": "Μικροναυπηγός · Συγγραφέας",
+    "en": "Micro-shipbuilder · Author"
+  },
+  "portraitAlt": {
+    "el": "Ο Ευάγγελος Γρυπιώτης στο εργαστήριό του, σκυμμένος πάνω σε ένα σκαρί",
+    "en": "Evangelos Grypiotis in his workshop, bent over a hull"
+  },
+  "bio": [
+    {
+      "el": "Γεννήθηκε, μεγάλωσε και ανδρώθηκε στη Νίκαια, όπου ζει και εργάζεται ως σήμερα. Μικρασιάτες οι γονείς του, από τα παράλια της Ιωνίας — και ο ίδιος δηλώνει Ίωνας, με πραγματική υπερηφάνεια.",
+      "en": "Born and raised in Nikaia, Piraeus, where he still lives and works. His parents came from the Ionian coast of Asia Minor — and he proudly calls himself an Ionian."
+    },
+    {
+      "el": "Η ιστορία και η θάλασσα, οι δύο μεγάλες του αγάπες, τον σαγηνεύουν από πολύ μικρό. Εδώ και περίπου σαράντα χρόνια μελετά και αποτυπώνει πλοία-σταθμούς της ναυσιπλοΐας, με απόλυτο σεβασμό στην κουλτούρα κάθε περιόδου.",
+      "en": "History and the sea, his two great loves, have captivated him since childhood. For some forty years he has studied and recreated landmark ships of navigation, with absolute respect for the culture of each period."
+    },
+    {
+      "el": "Τη συλλογή την παραχωρεί αφιλοκερδώς σε πολιτιστικούς φορείς, με μοναδικό σκοπό να μεταδώσει στο ευρύ κοινό —και κυρίως στους μαθητές— την ιστορία της ναυσιπλοΐας και της ναυπηγικής εξέλιξης.",
+      "en": "He lends the collection free of charge to non-profit cultural institutions, with a single aim: to pass on the history of navigation and shipbuilding to the public — and above all to students."
+    }
+  ],
+  "stats": [
+    {
+      "v": 40,
+      "pre": "~",
+      "label": {
+        "el": "χρόνια μελέτης και κατασκευής",
+        "en": "years of study and building"
+      }
+    },
+    {
+      "v": 20,
+      "pre": "",
+      "label": {
+        "el": "εκθέσεις, σε Ελλάδα και εξωτερικό",
+        "en": "exhibitions, in Greece and abroad"
+      }
+    },
+    {
+      "v": 25000,
+      "pre": "",
+      "label": {
+        "el": "επισκέψεις μαθητών σε εκπαιδευτικά προγράμματα",
+        "en": "student visits to educational programmes"
+      }
+    },
+    {
+      "v": 3,
+      "pre": "",
+      "label": {
+        "el": "Πρόεδροι της Δημοκρατίας τίμησαν τη συλλογή",
+        "en": "Presidents of the Republic honoured the collection"
+      }
+    }
+  ]
+}

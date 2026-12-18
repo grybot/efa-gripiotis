@@ -1,0 +1,28 @@
+{
+  "title": "Διάλεξη στο Λιμενικό Σώμα",
+  "titleEn": "A lecture for the Hellenic Coast Guard",
+  "year": "2024",
+  "order": 2,
+  "kind": "lecture",
+  "text": {
+    "el": "Συμμετέχει στο επεισόδιο της «Μηχανής του Χρόνου» για τους καπεταναίους πριν από την Επανάσταση και μιλά στη Σχολή του Λιμενικού Σώματος, στο Ναυτικό Οχυρό Σκαραμαγκά, για τη γέννηση του θαλάσσιου εμπορίου και τα λιμάνια της κλασικής Αθήνας.",
+    "en": "He contributes to the “Time Machine” episode on the captains before the Revolution, and speaks at the Coast Guard school at the Skaramangas Naval Fort on the birth of maritime trade and the ports of classical Athens."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2024-limeniko/prints/0/image.webp",
+      "caption": {
+        "el": "«Μηχανή του Χρόνου»: οι καπεταναίοι πριν από την Επανάσταση",
+        "en": "“Time Machine”: the captains before the Revolution"
+      }
+    },
+    {
+      "image": "/src/assets/log/2024-limeniko/prints/1/image.webp",
+      "caption": {
+        "el": "Η διάλεξη στη Σχολή του Λιμενικού Σώματος",
+        "en": "The Coast Guard school lecture"
+      }
+    }
+  ]
+}

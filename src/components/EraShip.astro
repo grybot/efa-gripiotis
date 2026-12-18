@@ -1,0 +1,31 @@
+---
+/**
+ * The fleet navigator's ship: a line silhouette that morphs era by era
+ * (see src/data/eras.ts) and rows with up to three tiers of oars.
+ */
+import { ERAS } from '../data/eras';
+import { bankPaths, strokeAt } from '../data/trireme';
+
+interface Props {
+  era?: number;
+}
+const { era = 0 } = Astro.props;
+const first = ERAS[era];
+const rest = strokeAt(Math.PI / 2);
+const tiers = [0, 1, 2].map((i) => (first.banks[i] ? bankPaths(first.banks[i], rest.angle, rest.lift) : { shaft: '', blade: '' }));
+---
+
+<svg class="trireme eraship" viewBox="0 -150 1000 450" aria-hidden="true" data-eraship>
+  <g class="trireme__oars">
+    {tiers.map((t, i) => (
+      <g data-bank={i}>
+        <path class="trireme__shaft" d={t.shaft} />
+        <path class="trireme__blade" d={t.blade} />
+      </g>
+    ))}
+  </g>
+  <path class="eraship__sails" data-part="sails" d={first.sails} />
+  <path class="trireme__line" data-part="masts" d={first.masts} />
+  <path class="eraship__hull" data-part="hull" d={first.hull} />
+  <path class="trireme__line trireme__line--fine" data-part="deck" d={first.deck} />
+</svg>

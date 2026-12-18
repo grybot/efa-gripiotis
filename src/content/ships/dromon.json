@@ -1,0 +1,63 @@
+{
+  "name": "Βυζαντινός Δρόμων",
+  "nameEn": "Byzantine Dromon",
+  "short": {
+    "el": "Δρόμων",
+    "en": "Dromon"
+  },
+  "era": {
+    "el": "600–1100 μ.Χ.",
+    "en": "AD 600–1100"
+  },
+  "text": {
+    "el": "Απόγονος της τριήρους: δύο σειρές των 25 κουπιών ανά πλευρά, τριγωνικά πανιά, πλήρωμα ως 300 ανδρών — και το υγρό πυρ.",
+    "en": "Heir of the trireme: two banks of 25 oars a side, lateen sails, a crew of up to 300 — and Greek fire."
+  },
+  "spec": {
+    "el": "",
+    "en": ""
+  },
+  "facts": [
+    {
+      "k": {
+        "el": "Εποχή",
+        "en": "Period"
+      },
+      "v": {
+        "el": "600–1100 μ.Χ.",
+        "en": "AD 600–1100"
+      }
+    },
+    {
+      "k": {
+        "el": "Κουπιά",
+        "en": "Oars"
+      },
+      "v": {
+        "el": "2 × 25 ανά πλευρά",
+        "en": "2 × 25 a side"
+      }
+    },
+    {
+      "k": {
+        "el": "Πλήρωμα",
+        "en": "Crew"
+      },
+      "v": {
+        "el": "Έως 300 άνδρες",
+        "en": "Up to 300 men"
+      }
+    }
+  ],
+  "more": {
+    "el": "Ξεκίνησε ως ελαφρύ κωπήλατο με μία σειρά κουπιά και εξελίχθηκε σε ισχυρό πολεμικό με δύο κατάρτια. Οπλισμένος με το υγρό πυρ, έγινε ο αδιαφιλονίκητος κυρίαρχος της Μεσογείου.",
+    "en": "It began as a light single-banked galley and grew into a powerful two-masted warship. Armed with Greek fire, it became the undisputed master of the Mediterranean."
+  },
+  "gallery": [
+    "/src/assets/ships/dromon/gallery/0.webp",
+    "/src/assets/ships/dromon/gallery/1.webp",
+    "/src/assets/ships/dromon/gallery/2.webp",
+    "/src/assets/ships/dromon/gallery/3.webp",
+    "/src/assets/ships/dromon/gallery/4.webp"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": {
+    "el": "Συλλογή Γρυπιώτη",
+    "en": "Grypiotis Collection"
+  },
+  "sub": {
+    "el": "Μουσείο Μικροναυπηγικής Τέχνης",
+    "en": "Museum of Micro-shipbuilding Art"
+  },
+  "title": {
+    "el": "Συλλογή Γρυπιώτη — Μουσείο Μικροναυπηγικής Τέχνης",
+    "en": "Grypiotis Collection — Museum of Micro-shipbuilding Art"
+  },
+  "description": {
+    "el": "Η συλλογή μικροναυπηγικής του Ευάγγελου Γρυπιώτη: πλοία-σταθμοί της ναυσιπλοΐας, από το Μινωικό πλοίο και την Αθηναϊκή τριήρη ως την κορβέτα του 1821.",
+    "en": "The micro-shipbuilding collection of Evangelos Grypiotis: landmark ships in the history of navigation, from the Minoan ship and the Athenian trireme to the corvette of 1821."
+  },
+  "email": "gripships@gmail.com",
+  "facebook": "https://www.facebook.com/Egripiotis",
+  "youtube": "https://www.youtube.com/channel/UC7My6P8m-ke9jmu_ZPDsK8Q",
+  "bioPdf": "https://www.evaggelosgrypiotis.com/wp-content/uploads/2024/08/viografiko-evaggelos-gripiotis.pdf",
+  "cvPdf": "https://www.evaggelosgrypiotis.com/wp-content/uploads/2024/12/CV-Evangelos-Grypiotis-Oct-2024_241010_133720.pdf",
+  "footerRights": {
+    "el": "Συλλογή Γρυπιώτη — Μουσείο Μικροναυπηγικής Τέχνης. Όλες οι φωτογραφίες απεικονίζουν έργα της συλλογής.",
+    "en": "Grypiotis Collection — Museum of Micro-shipbuilding Art. All photographs show works from the collection."
+  },
+  "footerTop": {
+    "el": "Πίσω στην πλώρη",
+    "en": "Back to the bow"
+  }
+}

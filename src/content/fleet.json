@@ -1,0 +1,36 @@
+{
+  "eyebrow": {
+    "el": "Ο στόλος",
+    "en": "The fleet"
+  },
+  "title": {
+    "el": "Τριάντα τρεις αιώνες ναυπηγικής",
+    "en": "Thirty-three centuries of shipbuilding"
+  },
+  "intro": {
+    "el": "Κάθε σκαρί, ένας σταθμός στην εξέλιξη της ναυσιπλοΐας — το πέρασμα από τα κουπιά στα ιστία. Κυλήστε για να διασχίσετε τους αιώνες.",
+    "en": "Each hull a milestone in the history of navigation — the passage from oar to sail. Scroll to cross the centuries."
+  },
+  "next": {
+    "label": {
+      "el": "Στο ναυπηγείο",
+      "en": "In the shipyard"
+    },
+    "name": {
+      "el": "Πλοίο της Δυναστείας Χαν",
+      "en": "A ship of the Han Dynasty"
+    },
+    "short": {
+      "el": "Πλοίο Χαν",
+      "en": "Han ship"
+    },
+    "era": {
+      "el": "206 π.Χ.–220 μ.Χ.",
+      "en": "206 BC–AD 220"
+    },
+    "text": {
+      "el": "Περίπου δύο μέτρα, υπό την αιγίδα της Πρεσβείας της Κίνας στην Αθήνα και της Ελληνικής Πρεσβείας στο Πεκίνο. Το ταξίδι συνεχίζεται.",
+      "en": "About two metres long, under the auspices of the Chinese Embassy in Athens and the Greek Embassy in Beijing. The voyage continues."
+    }
+  }
+}

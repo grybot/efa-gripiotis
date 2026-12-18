@@ -1,0 +1,80 @@
+---
+import '@fontsource/gfs-didot';
+import '@fontsource-variable/literata/opsz.css';
+import '@fontsource-variable/commissioner/flar.css';
+import '../styles/global.css';
+import { site, chapters, type Lang } from '../data/content';
+import { routes, type PageKey } from '../lib/routes';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+}
+const { lang, page = 'home' } = Astro.props;
+const t = (v: { el: string; en: string }) => v[lang];
+const origin = Astro.site?.origin ?? 'https://evaggelosgrypiotis.com';
+const url = new URL(routes[page][lang], origin).href;
+const elUrl = new URL(routes[page].el, origin).href;
+const enUrl = new URL(routes[page].en, origin).href;
+const pageTitle = page === 'home' ? t(site.title) : `${t(chapters.items[page].title)} — ${t(site.name)}`;
+const og = new URL('/img/og.jpg', origin).href;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: lang === 'el' ? 'Ευάγγελος Γρυπιώτης' : 'Evangelos Grypiotis',
+  jobTitle: lang === 'el' ? 'Μικροναυπηγός, συγγραφέας' : 'Micro-shipbuilder, author',
+  homeLocation: { '@type': 'Place', name: lang === 'el' ? 'Νίκαια, Πειραιάς' : 'Nikaia, Piraeus' },
+  award: lang === 'el' ? 'Βραβείο Ακαδημίας Αθηνών (2013)' : 'Academy of Athens Prize (2013)',
+  email: `mailto:${site.email}`,
+  sameAs: [site.facebook, site.youtube],
+  url,
+};
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={t(site.description)} />
+    <link rel="canonical" href={url} />
+    <link rel="alternate" hreflang="el" href={elUrl} />
+    <link rel="alternate" hreflang="en" href={enUrl} />
+    <link rel="alternate" hreflang="x-default" href={elUrl} />
+    <meta name="theme-color" content="#EEE5D3" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={t(site.description)} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={og} />
+    <meta property="og:locale" content={lang === 'el' ? 'el_GR' : 'en_GB'} />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    {page === 'home' && <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      imagesrcset="/img/hero-trireme-1200.webp 1200w, /img/hero-trireme-2000.webp 2000w, /img/hero-trireme-2800.webp 2800w"
+      imagesizes="(min-width: 900px) 80vw, 130vw"
+      fetchpriority="high"
+    />}
+
+    <script is:inline>
+      document.documentElement.classList.add('js');
+      try {
+        if (sessionStorage.getItem('sg-visited') || location.hash) document.documentElement.classList.add('visited');
+      } catch (e) {}
+    </script>
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </head>
+  <body>
+    <slot />
+    <script>
+      import '../scripts/main.ts';
+    </script>
+  </body>
+</html>

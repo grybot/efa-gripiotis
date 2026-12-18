@@ -1,0 +1,104 @@
+---
+import TriremeLine from '../TriremeLine.astro';
+import EraShip from '../EraShip.astro';
+import {
+  caps, site, nav, ui, hero, marquee, craft, fleet, voyage, anatomy, maker, log, contact, footer, chapters,
+  type Lang,
+} from '../../data/content';
+import { D, CUT, pic, waves, wavesFill, WAVE_UNITS, words, allShips } from '../../lib/page';
+import { routes, order, type PageKey } from '../../lib/routes';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+}
+const { lang, page = 'home' } = Astro.props;
+const t = (v: { el: string; en: string }) => v[lang];
+const home = routes.home[lang];
+const otherLang = lang === 'el' ? 'en' : 'el';
+const other = routes[page][otherLang];
+const fmtYear = (n: number) => (lang === 'el' ? n.toLocaleString('el-GR') : n.toLocaleString('en-GB'));
+const label = (k: string) => t(nav.find((n) => n.id === k)!.label);
+---
+
+  <!-- ───────────── Hero ───────────── -->
+  <section class="hero" data-hero>
+    <div class="hero__chart" aria-hidden="true" data-chart></div>
+    <div class="hero__grid" aria-hidden="true"></div>
+
+    <div class="hero__text">
+      <p class="kicker" data-hero-in>{caps(t(hero.kicker))}</p>
+      <h1 class="hero__title">
+        {hero.title[lang].map((line, i) => (
+          <span class="hero__line"><span class:list={['hero__line-in', { 'hero__line-in--accent': i === 1 }]} data-hero-line>{line}</span></span>
+        ))}
+      </h1>
+      <p class="hero__lede" data-hero-in>{t(hero.lede)}</p>
+      <a class="btn" href={routes.fleet[lang]} data-hero-in>
+        <span>{t(hero.cta)}</span>
+        <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h37M32 1l6 5-6 5" /></svg>
+      </a>
+    </div>
+
+    <svg class="sea sea--back" aria-hidden="true" viewBox={`0 0 ${WAVE_UNITS * 70} 60`} data-sea="0.6">
+      <path d={waves(WAVE_UNITS, 0.7, 40)} />
+    </svg>
+
+    <figure class="hero__ship" data-hero-ship>
+      <div class="hero__bob" data-hero-bob>
+        <img
+          class="hero__img"
+          src="/img/hero-trireme-2000.webp"
+          srcset="/img/hero-trireme-1200.webp 1200w, /img/hero-trireme-2000.webp 2000w, /img/hero-trireme-2800.webp 2800w"
+          sizes="(min-width: 900px) 80vw, 130vw"
+          width={D['hero-trireme'][0]}
+          height={D['hero-trireme'][1]}
+          alt={lang === 'el' ? 'Ομοίωμα Αθηναϊκής τριήρους από τη Συλλογή Γρυπιώτη, σε πλευρική άποψη, με τα πανιά και τις τρεις σειρές κουπιών.' : 'Model of an Athenian trireme from the Grypiotis Collection, in side view, with its sails and three tiers of oars.'}
+          fetchpriority="high"
+          decoding="async"
+        />
+        <div class="notes" aria-hidden="true">
+          <svg class="notes__lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+            {hero.notes.map((n) => (
+              <path data-note-line d={`M${n.x} ${n.y}V${n.ly}${n.lx !== n.x ? `H${n.lx}` : ''}`} />
+            ))}
+          </svg>
+          {hero.notes.map((n) => (
+            <i class="note-dot" style={`left:${n.x}%;top:${n.y}%`} data-note-dot></i>
+          ))}
+          {hero.notes.map((n) => (
+            <span class:list={['note', { 'note--left': n.lx < n.x }]} style={`left:${n.lx}%;top:${n.ly}%`} data-note>
+              <span class="note__label" lang="grc">{n.term}</span>
+              <span class="note__text">{t(n.note)}</span>
+            </span>
+          ))}
+        </div>
+      </div>
+      <figcaption class="hero__plate">{t(hero.plate)}</figcaption>
+    </figure>
+
+    <div class="sea-front" aria-hidden="true">
+      <svg class="sea sea--front" viewBox={`0 0 ${WAVE_UNITS * 100} 440`} preserveAspectRatio="xMinYMin slice" data-sea="1">
+        <path class="sea__fill" d={wavesFill(WAVE_UNITS, 1, 40, 400)} />
+        <path d={waves(WAVE_UNITS, 1, 40)} />
+      </svg>
+    </div>
+
+    <div class="hero__foot">
+      <p class="hero__coords">{t(hero.coords)}</p>
+      <p class="hero__cue"><span class="hero__cue-line" aria-hidden="true"></span>{t(hero.cue)}</p>
+    </div>
+  </section>
+
+  <!-- ───────────── Marquee of ship types ───────────── -->
+  <div class="band" aria-hidden="true" data-theme="dark">
+    <div class="band__track" data-marquee>
+      {[0, 1].map(() => (
+        <div class="band__group">
+          {marquee.map((m) => (
+            <span class="band__item">{t(m)}<svg class="band__sep" viewBox="0 0 24 24"><path d="M2 12C6 12 7 7 11 5c4-2 8 1 7 5-1 3-5 3-5 0" /></svg></span>
+          ))}
+        </div>
+      ))}
+    </div>
+  </div>

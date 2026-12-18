@@ -1,0 +1,21 @@
+{
+  "title": "Τιμή από το Πολεμικό Ναυτικό",
+  "titleEn": "Honoured by the Hellenic Navy",
+  "year": "2006",
+  "order": 1,
+  "kind": "honour",
+  "text": {
+    "el": "Δίπλωμα και τιμητική πλακέτα από τον Αρχηγό του Γενικού Επιτελείου Ναυτικού, σε τελετή στο θωρηκτό «Αβέρωφ».",
+    "en": "Diploma and honorary plaque from the Chief of the Hellenic Navy General Staff, at a ceremony aboard the battleship Averof."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2006-polemiko-naftiko/prints/0/image.webp",
+      "caption": {
+        "el": "Η βράβευση από το Πολεμικό Ναυτικό",
+        "en": "Honoured by the Hellenic Navy"
+      }
+    }
+  ]
+}

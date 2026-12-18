@@ -1,0 +1,124 @@
+---
+import { caps, log, logKinds, logMeta, logUi, dossierUi, type Lang } from '../../data/content';
+import { type PageKey } from '../../lib/routes';
+import { picture, full } from '../../lib/media';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+}
+const { lang } = Astro.props;
+const t = (v: { el: string; en: string }) => v[lang];
+
+const tilt = [-1.6, 1.3, -0.7];
+/** every milestone's photographs: a small thumbnail for the log, a large rendition for the viewer */
+const shots = Object.fromEntries(
+  await Promise.all(
+    log.entries.map(async (e) => [
+      e.id,
+      await Promise.all(
+        (logMeta[e.id]?.prints ?? []).map(async (pr) => {
+          const thumb = await picture(pr.src, [480]);
+          const big = await full(pr.src);
+          return { cap: t(pr.cap), thumb: thumb.src, w: thumb.width, h: thumb.height, big: big.src };
+        }),
+      ),
+    ]),
+  ),
+);
+---
+
+<section class="log" id="log" aria-labelledby="log-title" data-logbook>
+  <div class="wrap">
+    <header class="section-head section-head--row">
+      <p class="eyebrow" data-reveal><span class="eyebrow__num">{log.num}</span>{caps(t(log.eyebrow))}</p>
+      <h2 class="h2" id="log-title" data-split>{t(log.title)}</h2>
+    </header>
+
+    <div class="logx">
+      <div class="logx__aside" aria-hidden="true">
+        <p class="logx__year" data-logx-year>{[...log.entries[0].y].map((d) => <span class="yd"><span class="yd__face">{d}</span></span>)}</p>
+        <p class="logx__kind"><span data-logx-kind>{caps(t(logKinds[logMeta[log.entries[0].id].kind]))}</span></p>
+      </div>
+
+      <div class="logx__track">
+        <span class="logx__route" aria-hidden="true"><span class="logx__fill" data-logx-fill></span></span>
+        <span class="logx__ship" aria-hidden="true" data-logx-ship>
+          <svg viewBox="0 0 24 24"><circle class="logx__fix-ring" cx="12" cy="12" r="8.5" /><circle class="logx__fix-dot" cx="12" cy="12" r="3" /></svg>
+        </span>
+        <ol class="logx__list">
+          {log.entries.map((e, i) => {
+            const m = logMeta[e.id] ?? { kind: 'honour' };
+            const ps = shots[e.id] ?? [];
+            const kind = caps(t(logKinds[m.kind]));
+            const cont = i > 0 && log.entries[i - 1].y === e.y; // a further milestone in the same year
+            const head = t(e.h);
+            const rest = e[lang];
+            return (
+              <li class:list={['logx__entry', { 'is-cont': cont }]} data-logx data-year={e.y} data-kind={kind}>
+                {cont ? <span class="logx__tick" aria-hidden="true" /> : <span class="logx__seal" aria-hidden="true">’{e.y.slice(2)}</span>}
+                <div class="logx__body">
+                  <p class="logx__meta">
+                    <time datetime={e.y} class:list={{ 'sr-only': cont }}>{e.y}</time>
+                    <span>{kind}</span>
+                  </p>
+                  <p class="logx__head">{head}</p>
+                  {rest && <p class="logx__text">{rest}</p>}
+                </div>
+                {m.stele ? (
+                  <div class="logx__feature prints">
+                    <div class="stele__stone">
+                      {log.inscription.map((l) => <span lang="grc">{l}</span>)}
+                    </div>
+                    {ps.map((pr, k) => (
+                      <button type="button" class="print" style={`--r:1.2deg;--i:${k + 1};--ar:${(pr.w / pr.h).toFixed(3)}`} data-print={pr.big} data-w={pr.w} data-h={pr.h} data-cap={pr.cap} aria-label={`${t(logUi.view)}: ${pr.cap}`}>
+                        <img src={pr.thumb} width={pr.w} height={pr.h} alt="" loading="lazy" decoding="async" />
+                      </button>
+                    ))}
+                  </div>
+                ) : (
+                  ps.length > 0 && (
+                    <div class="prints">
+                      {ps.map((pr, k) => (
+                        <button type="button" class="print" style={`--r:${tilt[k % 3]}deg;--i:${k};--ar:${(pr.w / pr.h).toFixed(3)}`} data-print={pr.big} data-w={pr.w} data-h={pr.h} data-cap={pr.cap} aria-label={`${t(logUi.view)}: ${pr.cap}`}>
+                          <img src={pr.thumb} width={pr.w} height={pr.h} alt="" loading="lazy" decoding="async" />
+                        </button>
+                      ))}
+                    </div>
+                  )
+                )}
+              </li>
+            );
+          })}
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <dialog class="lightbox" aria-label={t(logUi.viewer)} data-lightbox data-lenis-prevent>
+    <figure class="lightbox__fig">
+      <img class="lightbox__img" alt="" data-lightbox-img />
+      <figcaption class="lightbox__cap" data-lightbox-cap></figcaption>
+    </figure>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" aria-label={t(logUi.prev)} data-lightbox-prev>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+    </button>
+    <button type="button" class="lightbox__nav lightbox__nav--next" aria-label={t(logUi.next)} data-lightbox-next>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
+    <button type="button" class="dossier__close lightbox__close" autofocus aria-label={t(dossierUi.close)} data-lightbox-close>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg>
+    </button>
+  </dialog>
+
+  <div class="ports" aria-label={t(log.portsTitle)}>
+    <p class="ports__title">{caps(t(log.portsTitle))}</p>
+    <div class="ports__track" data-marquee data-marquee-dir="-1">
+      {[0, 1].map(() => (
+        <div class="ports__group">
+          {log.ports[lang].map((pt) => <span>{pt}</span>)}
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

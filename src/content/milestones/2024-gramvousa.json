@@ -1,0 +1,28 @@
+{
+  "title": "«Οι Πειρατές της Γραμβούσας»",
+  "titleEn": "“The Pirates of Gramvousa”",
+  "year": "2024",
+  "order": 1,
+  "kind": "film",
+  "text": {
+    "el": "Ντοκιμαντέρ της COSMOTE HISTORY με τη συμμετοχή του και των πλοίων της συλλογής, στο 26ο Φεστιβάλ Ντοκιμαντέρ Θεσσαλονίκης.",
+    "en": "A COSMOTE HISTORY documentary featuring him and ships of the collection, at the 26th Thessaloniki Documentary Festival."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2024-gramvousa/prints/0/image.webp",
+      "caption": {
+        "el": "«Οι Πειρατές της Γραμβούσας», COSMOTE HISTORY",
+        "en": "“The Pirates of Gramvousa”, COSMOTE HISTORY"
+      }
+    },
+    {
+      "image": "/src/assets/log/2024-gramvousa/prints/1/image.webp",
+      "caption": {
+        "el": "Στο ντοκιμαντέρ",
+        "en": "In the documentary"
+      }
+    }
+  ]
+}

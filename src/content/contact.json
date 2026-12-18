@@ -1,0 +1,34 @@
+{
+  "eyebrow": {
+    "el": "Επικοινωνία",
+    "en": "Contact"
+  },
+  "title": {
+    "el": "Η συλλογή ταξιδεύει.",
+    "en": "The collection travels."
+  },
+  "text": {
+    "el": "Η συλλογή παραχωρείται αφιλοκερδώς σε πολιτιστικούς φορείς μη κερδοσκοπικού χαρακτήρα, σε σχολεία και εκπαιδευτικά προγράμματα. Για εκθέσεις, διαλέξεις και συνεργασίες:",
+    "en": "The collection is lent free of charge to non-profit cultural institutions, schools and educational programmes. For exhibitions, lectures and collaborations:"
+  },
+  "write": {
+    "el": "Γράψτε μας",
+    "en": "Write to us"
+  },
+  "follow": {
+    "el": "Ακολουθήστε",
+    "en": "Follow"
+  },
+  "docs": {
+    "el": "Έγγραφα",
+    "en": "Documents"
+  },
+  "bio": {
+    "el": "Βιογραφικό (PDF)",
+    "en": "Biography, Greek (PDF)"
+  },
+  "cv": {
+    "el": "CV στα αγγλικά (PDF)",
+    "en": "Curriculum vitae (PDF)"
+  }
+}

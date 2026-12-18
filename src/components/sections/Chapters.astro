@@ -1,0 +1,53 @@
+---
+import TriremeLine from '../TriremeLine.astro';
+import EraShip from '../EraShip.astro';
+import {
+  caps, site, nav, ui, hero, marquee, craft, fleet, voyage, anatomy, maker, log, contact, footer, chapters,
+  type Lang,
+} from '../../data/content';
+import { D, CUT, pic, waves, wavesFill, WAVE_UNITS, words, allShips } from '../../lib/page';
+import { routes, order, type PageKey } from '../../lib/routes';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+}
+const { lang, page = 'home' } = Astro.props;
+const t = (v: { el: string; en: string }) => v[lang];
+const home = routes.home[lang];
+const otherLang = lang === 'el' ? 'en' : 'el';
+const other = routes[page][otherLang];
+const fmtYear = (n: number) => (lang === 'el' ? n.toLocaleString('el-GR') : n.toLocaleString('en-GB'));
+const label = (k: string) => t(nav.find((n) => n.id === k)!.label);
+---
+
+<section class="chapters" aria-labelledby="chapters-title">
+  <div class="wrap">
+    <p class="statement" data-words>
+      {words(t(craft.statement)).map((w) => <span class="w">{w} </span>)}
+    </p>
+    <p class="eyebrow" id="chapters-title" data-reveal>{caps(t(chapters.eyebrow))}</p>
+    <ol class="chapters__grid">
+      {(['craft', 'fleet', 'trireme', 'maker'] as const).map((k) => {
+        const c = chapters.items[k];
+        const img = {
+          craft: '/img/venetian-interior-900.webp',
+          fleet: '/img/fleet/dromon-4-800.webp',
+          trireme: '/img/anatomy-lines-2000.webp',
+          maker: '/img/workshop-900.webp',
+        }[k];
+        return (
+          <li class={`chapter chapter--${k}`} data-reveal>
+            <a href={routes[k][lang]} class="chapter__link">
+              <span class="chapter__vitrine"><img src={img} alt="" loading="lazy" decoding="async" /></span>
+              <span class="chapter__num">{c.num}</span>
+              <span class="chapter__title">{t(c.title)}</span>
+              <span class="chapter__text">{t(c.text)}</span>
+              <span class="chapter__go" aria-hidden="true"><svg viewBox="0 0 40 12"><path d="M0 6h37M32 1l6 5-6 5" /></svg></span>
+            </a>
+          </li>
+        );
+      })}
+    </ol>
+  </div>
+</section>

@@ -1,0 +1,28 @@
+{
+  "title": "«ΝΑΥΣ», COSMOTE HISTORY",
+  "titleEn": "“NAUS”, COSMOTE HISTORY",
+  "year": "2017",
+  "order": 1,
+  "kind": "film",
+  "text": {
+    "el": "Το ιστορικό ντοκιμαντέρ παρουσιάζει την τέχνη της μικροναυπηγικής και τη συλλογή του.",
+    "en": "The historical documentary presents the art of micro-shipbuilding and his collection."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2017-nays/prints/0/image.webp",
+      "caption": {
+        "el": "«ΝΑΥΣ», COSMOTE HISTORY",
+        "en": "“NAUS”, COSMOTE HISTORY"
+      }
+    },
+    {
+      "image": "/src/assets/log/2017-nays/prints/1/image.webp",
+      "caption": {
+        "el": "Τα γυρίσματα",
+        "en": "Filming"
+      }
+    }
+  ]
+}

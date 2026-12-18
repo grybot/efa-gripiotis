@@ -1,0 +1,68 @@
+---
+import TriremeLine from '../TriremeLine.astro';
+import EraShip from '../EraShip.astro';
+import {
+  caps, site, nav, ui, hero, marquee, craft, fleet, voyage, anatomy, maker, log, contact, footer, chapters,
+  type Lang,
+} from '../../data/content';
+import { D, CUT, pic, waves, wavesFill, WAVE_UNITS, words, allShips } from '../../lib/page';
+import { routes, order, type PageKey } from '../../lib/routes';
+import { picture } from '../../lib/media';
+
+interface Props {
+  lang: Lang;
+  page?: PageKey;
+}
+const { lang, page = 'home' } = Astro.props;
+const t = (v: { el: string; en: string }) => v[lang];
+const home = routes.home[lang];
+const otherLang = lang === 'el' ? 'en' : 'el';
+const other = routes[page][otherLang];
+const fmtYear = (n: number) => (lang === 'el' ? n.toLocaleString('el-GR') : n.toLocaleString('en-GB'));
+const label = (k: string) => t(nav.find((n) => n.id === k)!.label);
+const figures = await Promise.all(craft.figures.map(async (f) => ({ ...f, p: await picture(f.img) })));
+---
+
+  <!-- ───────────── Αʹ Craft ───────────── -->
+  <section class="craft" id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow" data-reveal><span class="eyebrow__num">{craft.num}</span>{caps(t(craft.eyebrow))}</p>
+        <h2 class="h2" id="craft-title" data-split>{t(craft.title)}</h2>
+        <p class="section-head__intro" data-reveal>{t(craft.intro)}</p>
+      </header>
+
+      <p class="statement" data-words>
+        {words(t(craft.statement)).map((w) => <span class="w">{w} </span>)}
+      </p>
+
+      <div class="collage">
+        {figures.map((f, i) => {
+          const p = f.p;
+          return (
+            <figure class={`collage__fig collage__fig--${i + 1}`} data-speed={[-0.06, 0.1, -0.12, 0.05][i]}>
+              <div class="collage__img">
+                <img src={p.src} srcset={p.srcset} sizes="(min-width: 900px) 40vw, 90vw" width={p.width} height={p.height} alt={t(f.cap)} loading="lazy" decoding="async" />
+              </div>
+              <figcaption><span class="fig-no">{lang === 'el' ? 'Εικ.' : 'Fig.'} {i + 1}</span>{t(f.cap)}</figcaption>
+            </figure>
+          );
+        })}
+      </div>
+
+      <ol class="principles">
+        {craft.principles.map((p) => (
+          <li class="principle" data-reveal>
+            <span class="principle__num" aria-hidden="true">{p.num}</span>
+            <h3 class="principle__title">{t(p.title)}</h3>
+            <p>{t(p.text)}</p>
+          </li>
+        ))}
+      </ol>
+
+      <blockquote class="quote" data-reveal>
+        <svg class="quote__wave" viewBox="0 0 300 40" aria-hidden="true"><path d={waves(3, 1, 38)} /></svg>
+        <p>«{t(craft.quote)}»</p>
+      </blockquote>
+    </div>
+  </section>

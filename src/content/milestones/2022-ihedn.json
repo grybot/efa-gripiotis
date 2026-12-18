@@ -1,0 +1,28 @@
+{
+  "title": "Μετάλλιο του γαλλικού IHEDN",
+  "titleEn": "Medal of France’s IHEDN",
+  "year": "2022",
+  "order": 1,
+  "kind": "honour",
+  "text": {
+    "el": "Από το Institut des Hautes Études de Défense Nationale, για τη συμβολή του στην παγκόσμια ναυτική ιστορία.",
+    "en": "From the Institut des Hautes Études de Défense Nationale, for his contribution to world maritime history."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2022-ihedn/prints/0/image.webp",
+      "caption": {
+        "el": "Η απονομή του μεταλλίου",
+        "en": "Receiving the medal"
+      }
+    },
+    {
+      "image": "/src/assets/log/2022-ihedn/prints/1/image.webp",
+      "caption": {
+        "el": "Το μετάλλιο του IHEDN",
+        "en": "The IHEDN medal"
+      }
+    }
+  ]
+}

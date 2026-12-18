@@ -1,0 +1,28 @@
+{
+  "title": "Η συλλογή στο Υπουργείο Ναυτιλίας",
+  "titleEn": "The collection at the Ministry of Maritime Affairs",
+  "year": "2018",
+  "order": 1,
+  "kind": "exhibition",
+  "text": {
+    "el": "Στο πλαίσιο των «Ποσειδωνίων 2018» φιλοξενείται εκεί μεγάλο μέρος της, σε έκθεση που παρατείνεται έως σήμερα. Την τιμά με την παρουσία του ο Πρόεδρος της Δημοκρατίας Προκόπιος Παυλόπουλος.",
+    "en": "For “Posidonia 2018” a large part of it is shown there, in an exhibition extended to this day. President Prokopios Pavlopoulos honours it with his presence."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2018-posidonia/prints/0/image.webp",
+      "caption": {
+        "el": "Η συλλογή στο Υπουργείο Ναυτιλίας",
+        "en": "The collection at the Ministry of Maritime Affairs"
+      }
+    },
+    {
+      "image": "/src/assets/log/2018-posidonia/prints/1/image.webp",
+      "caption": {
+        "el": "Με τον Πρόεδρο της Δημοκρατίας Προκόπιο Παυλόπουλο",
+        "en": "With President Prokopios Pavlopoulos"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Δεύτερη σειρά «Ελληνική Ναυτιλία»",
+  "titleEn": "A second “Hellenic Shipping” series",
+  "year": "2012",
+  "order": 1,
+  "kind": "stamps",
+  "text": {
+    "el": "Τα ΕΛΤΑ εκδίδουν νέα σειρά γραμματοσήμων, με τη δεύτερη ιστορική του μελέτη, για την περίοδο 1453–1821.",
+    "en": "Hellenic Post issues a new stamp series with his second historical study, covering 1453–1821."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2012-elliniki-naftilia/prints/0/image.webp",
+      "caption": {
+        "el": "Η δεύτερη σειρά «Ελληνική Ναυτιλία»",
+        "en": "The second “Hellenic Shipping” series"
+      }
+    },
+    {
+      "image": "/src/assets/log/2012-elliniki-naftilia/prints/1/image.webp",
+      "caption": {
+        "el": "Η μελέτη για την περίοδο 1453–1821",
+        "en": "The study of 1453–1821"
+      }
+    }
+  ]
+}

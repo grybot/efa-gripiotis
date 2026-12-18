@@ -1,0 +1,59 @@
+{
+  "name": "Καταδρομική Κορβέτα",
+  "nameEn": "Raiding Corvette",
+  "short": {
+    "el": "Κορβέτα",
+    "en": "Corvette"
+  },
+  "era": {
+    "el": "1821",
+    "en": "1821"
+  },
+  "text": {
+    "el": "Η μεγαλύτερη μονάδα μάχης του επαναστατικού στόλου: 24–34 πυροβόλα, περίπου 35 μ. μήκος, πλήρωμα 150–200 ανδρών.",
+    "en": "The largest fighting unit of the revolutionary fleet: 24–34 guns, some 35 m long, a crew of 150–200."
+  },
+  "spec": {
+    "el": "",
+    "en": ""
+  },
+  "facts": [
+    {
+      "k": {
+        "el": "Οπλισμός",
+        "en": "Guns"
+      },
+      "v": {
+        "el": "24–34 πυροβόλα",
+        "en": "24–34 guns"
+      }
+    },
+    {
+      "k": {
+        "el": "Μήκος / εκτόπισμα",
+        "en": "Length / displacement"
+      },
+      "v": {
+        "el": "~35 μ. / 400+ τόνοι",
+        "en": "~35 m / 400+ tons"
+      }
+    },
+    {
+      "k": {
+        "el": "Πλήρωμα",
+        "en": "Crew"
+      },
+      "v": {
+        "el": "150–200 άνδρες",
+        "en": "150–200 men"
+      }
+    }
+  ],
+  "more": {
+    "el": "Τύπος ανάμεσα στη φρεγάτα και στον πάρωνα: ελαφρύ, ταχύτατο, κατάλληλο για επιδρομές. Όσα είχαν ιστιοφορία φρεγάτας και οπλισμό κορβέτας ονομάζονταν «χονδρές κορβέτες».",
+    "en": "Between the frigate and the brig: light, very fast, made for raiding. Those with a frigate’s rig and a corvette’s guns were called “heavy corvettes”."
+  },
+  "gallery": [
+    "/src/assets/ships/corvette/gallery/0.webp"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Έκθεση στο Ελληνικό Μουσείο της Μελβούρνης",
+  "titleEn": "Exhibition at the Hellenic Museum, Melbourne",
+  "year": "2011",
+  "order": 1,
+  "kind": "stamps",
+  "text": {
+    "el": "Τα ΕΛΤΑ εκδίδουν τη σειρά γραμματοσήμων «Ελληνική Ναυτιλία» με την ιστορική του μελέτη.",
+    "en": "Hellenic Post issues the “Hellenic Shipping” stamp series with his historical study."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2011-melvourni/prints/0/image.webp",
+      "caption": {
+        "el": "Στο Ελληνικό Μουσείο της Μελβούρνης",
+        "en": "At the Hellenic Museum, Melbourne"
+      }
+    },
+    {
+      "image": "/src/assets/log/2011-melvourni/prints/1/image.webp",
+      "caption": {
+        "el": "Η σειρά «Ελληνική Ναυτιλία»",
+        "en": "The “Hellenic Shipping” stamps"
+      }
+    },
+    {
+      "image": "/src/assets/log/2011-melvourni/prints/2/image.webp",
+      "caption": {
+        "el": "Ιδιόχειρη επιστολή του Προέδρου της Δημοκρατίας Κάρολου Παπούλια",
+        "en": "A handwritten letter from President Karolos Papoulias"
+      }
+    }
+  ]
+}

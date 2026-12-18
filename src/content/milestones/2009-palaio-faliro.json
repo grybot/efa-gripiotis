@@ -1,0 +1,28 @@
+{
+  "title": "Μετάλλιο της πόλης του Παλαιού Φαλήρου",
+  "titleEn": "Medal of the City of Palaio Faliro",
+  "year": "2009",
+  "order": 1,
+  "kind": "honour",
+  "text": {
+    "el": "Δύο αμερικανικά κολέγια, το Orange Coast College και το Saddleback College, του προτείνουν συνεργασία για τη ναυτιλία και τη ναυπηγική των αρχαίων Ελλήνων.",
+    "en": "Two American colleges, Orange Coast College and Saddleback College, invite him to collaborate on the seafaring and shipbuilding of the ancient Greeks."
+  },
+  "stele": false,
+  "prints": [
+    {
+      "image": "/src/assets/log/2009-palaio-faliro/prints/0/image.webp",
+      "caption": {
+        "el": "Το μετάλλιο της πόλης του Παλαιού Φαλήρου",
+        "en": "The medal of the City of Palaio Faliro"
+      }
+    },
+    {
+      "image": "/src/assets/log/2009-palaio-faliro/prints/1/image.webp",
+      "caption": {
+        "el": "Επιστολή του Orange Coast College",
+        "en": "A letter from Orange Coast College"
+      }
+    }
+  ]
+}
